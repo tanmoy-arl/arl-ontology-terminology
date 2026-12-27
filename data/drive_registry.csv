@@ -1,0 +1,1125 @@
+term,normalized_key,category,status,existing_match,match_type,definition,acronyms,sources
+Document Disposal,documentdisposal,Defined term,new_core,,,"Secure, irreversible destruction of data or documents no longer required for business purposes, performed following organizational and regulatory guidelines.",,Function/Admin/Document Disposal Procedure.md
+Sensitive Documents,sensitivedocuments,Defined term,new_core,,,Documents that contain confidential or proprietary information that could affect the organization’s operations or reputation if disclosed.,,Function/Admin/Document Disposal Procedure.md
+Retention Period,retentionperiod,Defined term,new_core,,,The duration for which a document must be retained before it can be considered for disposal.,,Function/Admin/Document Disposal Procedure.md
+Object,object,Defined term,new_core,,,"Anything ARL creates, receives, owns, uses, stores, transmits, processes, approves, relies upon, publishes, archives or destroys in connection with its business (IGS 2.1)",,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Record,record,Defined term,new_core,,,"An object retained as evidence of a decision, transaction or activity, and not merely a working aid",,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Instrument,instrument,Defined term,new_core,,,"A governance document — policy, SOP, standard, framework, procedure, guideline, manual, work instruction or ToR",,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Classification,classification,Defined term,new_core,,,"The IGS category (one of twelve) plus secondary tags, assigned by what the object is and does",,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Category 12,category12,Defined term,new_core,,,"The IGS category for unclassified, hybrid, emerging and AI-generated objects",,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Governed architecture,governedarchitecture,Defined term,new_core,,,The Project File Structure and its two branches as defined in Annex A,,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Register,register,Defined term,new_core,,,"The controlled list of objects, their metadata, provenance and status",,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Steward,steward,Defined term,new_core,,,The role responsible for day-to-day governance and quality of a category or branch,,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Owner,owner,Defined term,existing,Owner (partial),alias/legacy/synonym,The role accountable for a category or branch and the objects in it,,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Custodian,custodian,Defined term,new_core,,,The role accountable for safekeeping \- currently the Head of Revenue and Credit Control.,,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Legal hold,legalhold,Defined term,new_core,,,A directive suspending all disposal for a defined set of objects,,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md; PRC / GCIS / IGS
+Evidence,evidence,Defined term,new_core,,,"An object that demonstrates a control operated, when, by whom, and with what outcome",,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Status,status,Defined term,new_core,,,"DRAFT, REVIEW, APPROVED, SUPERSEDED or ARCHIVED",,Function/ESG & Sustainability/Information Governance/ARL-IG-POL-01-01 Information Management and Storage Policy v1.md
+Marketing Investment,marketinginvestment,Defined term,new_core,,,"Any planned expenditure intended to build brand equity and/or generate current or future demand, measured against an objective and expected return. Includes A&P, market research, product/marketing development, activation and promotion.",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Marketing Expense,marketingexpense,Defined term,new_core,,,The periodic P&L charge (Opex) recognised for marketing investment as it is consumed; distinct from the commitment decision to invest.,,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Brand Investment,brandinvestment,Defined term,new_core,,,"Spend that builds long-term brand equity, mental availability and differentiation (e.g., brand campaigns, sponsorships, content), where returns are realised over multiple periods, not solely in-period.",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Trade Investment,tradeinvestment,Defined term,new_core,,,"Spend directed at the trade/channel (distributors, wholesalers, retailers) to secure distribution, display, shelf space or sell-in (e.g., trade margins, schemes, discounts, merchandising).",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Consumer Investment,consumerinvestment,Defined term,new_core,,,"Spend directed at end consumers to drive awareness, trial, consideration or repeat purchase (e.g., consumer media, consumer promotions, sampling).",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+A&P (Advertising & Promotion),&p,Defined term,new_core,,,"The combined advertising and promotion budget covering media, production, agency fees and promotion, as defined in the Chart of Accounts (Section 24).",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+ROMI / Marketing ROI,romi/marketingroi,Defined term,new_core,,,"Incremental contribution (gross margin) generated by an investment, divided by the investment. ROMI = Incremental Gross Profit ÷ Marketing Investment. A ROMI of 1.0 means the investment returned exactly its own cost in gross margin.",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Base Business,basebusiness,Defined term,new_core,,,"The sales that would occur without the marketing investment, holding price, distribution and seasonality constant. The counterfactual against which incremental impact is measured.",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Incremental Sales,incrementalsales,Defined term,new_core,,,"Total sales in the measurement window minus base sales (adjusted for seasonality, price changes, distribution expansion and cannibalization).",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Brand Building vs Sales Activation,brandbuildingvssalesactivation,Defined term,new_core,,,"Brand Building = investment in mental availability, salience and equity (long-term, memory-based). Sales Activation = investment that triggers immediate purchase (short-term, behaviour-based). Brand plans must state the intended split (e.g., 60/40) and measure each separately.",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Zero-Based Budgeting (ZBB),zerobasedbudgeting,Defined term,new_core,,,"A budgeting method in which every activity and line item must be justified from zero each cycle, ranked by objective/ROI, rather than carried forward from the prior year.",ZBB,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Proof of Performance (PoP),proofperformance,Defined term,new_core,,,"Independent evidence that an activity actually occurred and met its agreed deliverables (telecast certificate, publication tearsheet, OOH site photo, activation report, signed scheme claim) — a precondition for invoice validation and payment.",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Post-Investment Review (PIR),postinvestmentreview,Defined term,new_core,,,"A formal comparison of approved vs actual investment, sales, incremental sales, margin, ROMI and brand/execution KPIs, resulting in a Continue/Modify/Stop/Scale decision.",PIR,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Commitment,commitment,Defined term,new_core,,,"A legally or contractually binding obligation (signed PO, contract, media booking) that consumes budget even before invoice; tracked separately from accrual and cash.",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Base Rate Card / Benchmark,baseratecard/benchmark,Defined term,new_core,,,"The agreed reference price for a service (per GRP, per CPM, per event, per unit) against which negotiated rates and invoices are validated.",,Function/Finance/[Draft] From Mostak Sir/Akij_Brands_Marketing_Investment_Policy.md
+Purchase-to-Pay (P2P),purchasepay,Defined term,new_core,,,"The end-to-end process connecting sourcing, procurement and supply chain, through goods/service receipt, to vendor payment.",P2P,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Purchase Requisition (PR),purchaserequisition,Defined term,new_core,,,"Internal document by which a user department requests goods/services, specifying item, quantity, stock on hand, new/existing status, last purchase date, requestor and approver.",PR,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Purchase Order (PO),purchaseorder,Defined term,new_core,,,"Contractual order issued to a vendor after approval, specifying items, quantity, price, terms, delivery and payment.",PO,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Goods/Service Receipt Note (GRN/SRN),goods/servicereceiptnote,Defined term,new_core,,,Record confirming goods received or services rendered in accordance with the PO; issued by Store/designated personnel or the DoA-authorised responsible.,GRN_SRN,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Three-way match,threewaymatch,Defined term,new_core,,,"Independent reconciliation of PO, GRN/SRN and Invoice (quantity, rate, VAT/Tax) before payment.",,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+No PO No Pay (NPNP),noponopay,Defined term,new_core,,,Rule that invoices cannot be paid unless a PO (or approved exception) was issued first.,NPNP,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Retrospective Purchase,retrospectivepurchase,Defined term,new_core,,,Creating a PO after goods/services have already been rendered — prohibited except with Group CEO approval.,,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Remedy of Cover,remedycover,Defined term,new_core,,,"Recovering, from a breaching supplier, the extra cost of sourcing the same items from an alternative supplier.",,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Advance Payment,advancepayment,Defined term,new_core,,,Payment to a vendor before delivery of goods or performance of services.,,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Mushak 6.3,mushak63,Defined term,new_core,,,The VAT challan (invoice) issued by the supplier under Bangladesh VAT law.,,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Comparative Statement,comparativestatement,Defined term,new_core,,,Normalised comparison of vendor quotations (per item) to select the most suitable vendor.,,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Cluster Procurement Head,clusterprocurementhead,Defined term,new_core,,,"The procurement lead accountable for vendor onboarding, PR and PO within the cluster; reports through CSCO.",,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Delegation of Authority (DoA) / SOA,delegationauthority/soa,Defined term,existing,DoA,alias/legacy/synonym,"The signed authority schedule prescribing who may initiate, approve, receive and pay at each value.",,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md
+Quality Control (QC),qualitycontrol,Defined term,new_core,,,Independent verification that received goods/services meet specifications.,QC,Function/Finance/[Draft] From Mostak Sir/Akij_Resource_Purchase_to_Pay_P2P_Policy.md; Role register
+Staff Car,staffcar,Defined term,new_core,,,Vehicle allocated for employee transportation for business visits.,,Function/HR/Pick and Drop Service Policy Fixed Base.md
+Pick & Drop Service,pick&dropservice,Defined term,new_core,,,Daily employee transportation service.,,Function/HR/Pick and Drop Service Policy Fixed Base.md
+Remote Office Location,remoteofficelocation,Defined term,new_core,,,Predefined factory locations designated for Governance Team visits.,,Function/HR/Pick and Drop Service Policy Fixed Base.md
+Exceptional Location Visit,exceptionallocationvisit,Defined term,new_core,,,"Visits are required outside the scheduled remote office location, as per management orders.",,Function/HR/Pick and Drop Service Policy Fixed Base.md
+TA/DA Policy,ta/dapolicy,Defined term,new_core,,,Exceptional location visits approved by management as per Business Need/Management Decision or BoD’s Call.,,Function/HR/Pick and Drop Service Policy Fixed Base.md
+Governance Team,governanceteam,Defined term,new_core,,,Employees responsible for remote office oversight.,,Function/HR/Pick and Drop Service Policy Fixed Base.md
+Flexible Remote Office Visits,flexibleremoteofficevisits,Defined term,new_core,,,Visits to designated factory locations with timing tailored to business needs.,,Function/HR/Pick and Drop Service Policy Fixiable Base.md
+Delivery Order (DO),deliveryorder,Defined term,new_core,,,An official order authorizing product release and delivery.,DO,Function/Logistics & Distribution/Akij Resource (AR) Operational Policy for Ghat-Depot.md
+"Swiping, Busting, Rebagging",swipingbustingrebagging,Defined term,new_core,,,Processes to maintain product and packaging integrity during handling.,,Function/Logistics & Distribution/Akij Resource (AR) Operational Policy for Ghat-Depot.md
+S&OP,s&op,Defined term,existing,S&OP,canonical,Sales & Operations Planning (integrated planning cycle),S&OP,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+ABP,abp,Defined term,new_core,,,Annual Business Plan.,ABP,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+AOP,aop,Defined term,new_core,,,Annual Operating Plan.,AOP,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+CDP,cdp,Defined term,new_core,,,Consensus Demand Plan — the single aligned demand number agreed at DPR.,CDP,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+DPR,dpr,Defined term,new_core,,,Demand Plan Review — Meeting 1 of the S&OP cycle.,DPR,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+DSR,dsr,Defined term,new_core,,,Demand Supply Reconciliation — Meeting 2 of the S&OP cycle.,DSR,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+MRP,mrp,Defined term,new_core,,,Material Requirement Planning,MRP,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+BOM,bom,Defined term,new_core,,,Bill of Materials,BOM,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+SLOB,slob,Defined term,new_core,,,Slow-Moving and Obsolete stock.,SLOB,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+MAPE,mape,Defined term,new_core,,,Mean Absolute Percentage Error — forecast accuracy measure calculated at SKU level (see Section 9).,MAPE,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+WMAPE,wmape,Defined term,new_core,,,Weighted Mean Absolute Percentage Error (volume-weighted) — forecast accuracy measure calculated at consolidated total level (see Section 9).,WMAPE,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+RCA,rca,Defined term,new_core,,,Root Cause Analysis.,RCA,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+NPD,npd,Defined term,new_core,,,New Product Development.,NPD,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+FPR,fpr,Defined term,new_core,,,Function/Party Responsible — the owning function/role for each line item in the Section 8 cycle table.,FPR,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+CSCO,csco,Defined term,new_core,,,Chief Supply Chain Officer.,CSCO,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+CBDO,cbdo,Defined term,new_core,,,Chief Business Development Officer,CBDO,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+CFO,cfo,Defined term,new_core,,,Chief Financial Officer.,CFO,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+DCOO,dcoo,Defined term,new_core,,,Deputy Chief Operating Officer,DCOO,Function/Procurement/26 - S&OP Policy_V1_June'26.md
+Authoritative copy,authoritativecopy,Defined term,new_core,,,The single copy designated in the register as the copy of record. All others are reference copies and carry no authority. Only the copy in the controlled Drive folder is authoritative; an ERP attachment or e-mail is a working copy.,,"Function/Revenue/Akij Resource - Revenue and Credit - Document Control/ARL-RCC-DCP-01-01 Document Control, Preservation, Storage and Disposal Policy - Revenue and Credit (Draft).md"
+Original instrument,originalinstrument,Defined term,new_core,,,"A document whose legal effect depends on its physical form, signature, seal, endorsement or possession \- agreement, cheque, bank guarantee, letter of credit, title document.",,"Function/Revenue/Akij Resource - Revenue and Credit - Document Control/ARL-RCC-DCP-01-01 Document Control, Preservation, Storage and Disposal Policy - Revenue and Credit (Draft).md"
+Register ID,registerid,Defined term,new_core,,,"Unique identifier issued by the master register, linking the digital file, the physical original, the customer and every later action.",,"Function/Revenue/Akij Resource - Revenue and Credit - Document Control/ARL-RCC-DCP-01-01 Document Control, Preservation, Storage and Disposal Policy - Revenue and Credit (Draft).md"
+Review / retention trigger,review/retentiontrigger,Defined term,new_core,,,The event requiring re-verification / the event starting the retention clock. They are not the same clock.,,"Function/Revenue/Akij Resource - Revenue and Credit - Document Control/ARL-RCC-DCP-01-01 Document Control, Preservation, Storage and Disposal Policy - Revenue and Credit (Draft).md"
+Disposition authority,dispositionauthority,Defined term,new_core,,,"The approved instrument stating, per class, the action, the retention period and the trigger (ISO 15489-1:2016, 8.5); disposition is the implementation of those decisions (ISO/TS 7538:2024).",,"Function/Revenue/Akij Resource - Revenue and Credit - Document Control/ARL-RCC-DCP-01-01 Document Control, Preservation, Storage and Disposal Policy - Revenue and Credit (Draft).md"
+True copy / scan check,truecopy/scancheck,Defined term,new_core,,,"A copy verified against the original by a second person and recorded as such / the documented test that a scan is complete, legible and page-for-page. Checkout is the controlled release of an original for a defined period; restoration is recovery from backup, evidenced by a record.",,"Function/Revenue/Akij Resource - Revenue and Credit - Document Control/ARL-RCC-DCP-01-01 Document Control, Preservation, Storage and Disposal Policy - Revenue and Credit (Draft).md"
+BEFTN,beftn,Defined term,new_core,,,Bangladesh Electronic Funds Transfer Network — interbank electronic fund transfer system for payments below RTGS threshold,BEFTN,Function/Treasury/Treasury Manual-Draft.md
+BFI,bfi,Defined term,new_core,,,"Bank Financial Institution — commercial, Islamic, or specialized bank licensed by Bangladesh Bank",BFI,Function/Treasury/Treasury Manual-Draft.md
+BTB LC,btblc,Defined term,new_core,,,Back-to-Back Letter of Credit — secondary LC opened using an export LC as collateral for raw material imports,,Function/Treasury/Treasury Manual-Draft.md
+CDR-001,cdr001,Defined term,new_core,,,Customer Dues Report — monthly ERP extract of all customer outstanding balances as at month-end,,Function/Treasury/Treasury Manual-Draft.md
+DCT-001,dct001,Defined term,new_core,,,"Daily Cash Position Template — morning report of all bank balances, ERP balances, and liquidity position",,Function/Treasury/Treasury Manual-Draft.md
+DMS,dms,Defined term,new_core,,,Document Management System — digital repository for all treasury and corporate documents,DMS,Function/Treasury/Treasury Manual-Draft.md
+DSO,dso,Defined term,existing,DSO / DPO / DIO,canonical,Days Sales Outstanding — (Accounts Receivable / Net Sales) × Days; measures average collection period,DSO,Function/Treasury/Treasury Manual-Draft.md
+EDF,edf,Defined term,new_core,,,Export Development Fund — low-cost refinancing from Bangladesh Bank for export-oriented businesses,EDF,Function/Treasury/Treasury Manual-Draft.md
+ECL,ecl,Defined term,new_core,,,Expected Credit Loss — IFRS 9 provision methodology for trade receivables based on aging and historical loss data,ECL,Function/Treasury/Treasury Manual-Draft.md
+EIR,eir,Defined term,new_core,,,Effective Interest Rate — IFRS 9 method for recognizing interest income/expense on financial instruments,EIR,Function/Treasury/Treasury Manual-Draft.md
+ERP,erp,Defined term,existing,ERP,canonical,Enterprise Resource Planning,ERP,Function/Treasury/Treasury Manual-Draft.md
+EXP Form,expform,Defined term,new_core,,,Export Declaration Form — Bangladesh Bank mandatory form for all export proceeds; must close within 120 days,,Function/Treasury/Treasury Manual-Draft.md
+FDR,fdr,Defined term,new_core,,,Fixed Deposit Receipt — term deposit instrument with Bangladesh scheduled banks; classified at amortized cost under IFRS 9,FDR,Function/Treasury/Treasury Manual-Draft.md
+FXER-001,fxer001,Defined term,new_core,,,FX Exposure Report — monthly report of ARL's net foreign currency position submitted to CFO,,Function/Treasury/Treasury Manual-Draft.md
+FXRC-001,fxrc001,Defined term,new_core,,,FX Rate Comparison Sheet — records competitive FX quotes from 3–5 banks before FX execution,,Function/Treasury/Treasury Manual-Draft.md
+GRN,grn,Defined term,new_core,,,Goods Receipt Note (receipt posting against PO).,GRN,Function/Treasury/Treasury Manual-Draft.md
+ILCR-001,ilcr001,Defined term,new_core,,,"Import LC Register — ERP register of all active import LCs with amounts, expiry, and status",,Function/Treasury/Treasury Manual-Draft.md
+ITM-001,itm001,Defined term,new_core,,,Intercompany Transfer Memo — formal document for all fund transfers between ARL SBUs,,Function/Treasury/Treasury Manual-Draft.md
+LCA,lca,Defined term,new_core,,,Letter of Credit Authorization — Bangladesh Bank approval required for certain regulated imports,LCA,Function/Treasury/Treasury Manual-Draft.md
+LR-001,lr001,Defined term,new_core,,,"Loan Register — ERP register of all banking facilities, drawdowns, repayments, and interest schedules",,Function/Treasury/Treasury Manual-Draft.md
+MCLR-001,mclr001,Defined term,new_core,,,Month-End Cash & Liquidity Report — comprehensive monthly cash summary submitted to CFO,,Function/Treasury/Treasury Manual-Draft.md
+NBFI,nbfi,Defined term,new_core,,,"Non-Bank Financial Institution — leasing, insurance, and other financial companies licensed by Bangladesh Bank",NBFI,Function/Treasury/Treasury Manual-Draft.md
+PDN,pdn,Defined term,new_core,,,Payment Due Notification — ERP-generated alert 5 working days before invoice maturity date,PDN,Function/Treasury/Treasury Manual-Draft.md
+PPSSA,ppssa,Defined term,new_core,,,Pari-Passu Security Sharing Agreement — agreement between multiple lenders to share security on equal footing,PPSSA,Function/Treasury/Treasury Manual-Draft.md
+RPC-001,rpc001,Defined term,new_core,,,Regulatory Payment Calendar — compliance calendar tracking all tax and statutory payment deadlines,,Function/Treasury/Treasury Manual-Draft.md
+RTGS,rtgs,Defined term,new_core,,,Real Time Gross Settlement — Bangladesh Bank's system for high-value same-day fund transfers above threshold,RTGS,Function/Treasury/Treasury Manual-Draft.md
+SBU,sbu,Defined term,existing,SBU,alias/legacy/synonym,Strategic Business Unit — individual business entity under Akij Resources Group,SBU,Function/Treasury/Treasury Manual-Draft.md
+SOA-001,soa001,Defined term,new_core,,,Statement of Account — monthly PDF statement issued to each customer showing outstanding dues,,Function/Treasury/Treasury Manual-Draft.md
+TDS,tds,Defined term,new_core,,,Tax Deducted at Source (withholding).,TDS,Function/Treasury/Treasury Manual-Draft.md
+UCP 600,ucp600,Defined term,new_core,,,Uniform Customs and Practice for Documentary Credits — ICC rules governing all LC transactions,,Function/Treasury/Treasury Manual-Draft.md
+UPAS LC,upaslc,Defined term,new_core,,,Usance Payable at Sight — LC type where buyer gets usance credit period but seller receives sight payment,,Function/Treasury/Treasury Manual-Draft.md
+VDS,vds,Defined term,new_core,,,VAT Deducted at Source — VAT withheld from vendor payments per Bangladesh VAT Act 2012,VDS,Function/Treasury/Treasury Manual-Draft.md
+WPB-001,wpb001,Defined term,new_core,,,"Weekly Payment Batch — ERP-compiled list of all vendor payments due for the week, prepared every Thursday",,Function/Treasury/Treasury Manual-Draft.md
+SO / DO,so/do,Defined term,new_core,,,ales Order / Delivery Order,,SBU/ARL/Import – Sales – Delivery – Collection – Recovery SOP.md
+TSO,tso,Defined term,new_core,,,Territory Sales Officer,TSO,SBU/ARL/Import – Sales – Delivery – Collection – Recovery SOP.md
+CBO,cbo,Defined term,new_core,,,Chief Business Officer,CBO,SBU/ARL/Import – Sales – Delivery – Collection – Recovery SOP.md
+POD,pod,Defined term,new_core,,,Proof of Delivery,POD,SBU/ARL/Import – Sales – Delivery – Collection – Recovery SOP.md
+Challan,challan,Defined term,new_core,,,elivery/dispatch document accompanying goods out of the warehouse,,SBU/ARL/Import – Sales – Delivery – Collection – Recovery SOP.md
+Aging,aging,Defined term,new_core,,,umber of days a receivable is outstanding past its due date,,SBU/ARL/Import – Sales – Delivery – Collection – Recovery SOP.md
+SLA / TAT,sla/tat,Defined term,new_core,,,Service Level Agreement / Turn-Around Time.,,SBU/ARL/Import – Sales – Delivery – Collection – Recovery SOP.md
+C&F Agent,c&fagent,Defined term,new_core,,,Clearing & Forwarding Agent — handles customs clearance of imported shipments,,"SBU/ARL/Import, Sales, Delivery & Collections.md"
+ERP / IBOS,erp/ibos,Defined term,existing,ERP,canonical,"Enterprise Resource Planning system used to record inventory, pricing, and orders",,"SBU/ARL/Import, Sales, Delivery & Collections.md"
+SO,so,Defined term,new_core,,,Sales Order,SO,"SBU/ARL/Import, Sales, Delivery & Collections.md"
+DO,do,Defined term,new_core,,,Delivery Order,DO,"SBU/ARL/Import, Sales, Delivery & Collections.md"
+VAT,vat,Defined term,new_core,,,Value Added Tax,VAT,"SBU/ARL/Import, Sales, Delivery & Collections.md"
+SLA,sla,Defined term,new_core,,,Service Level Agreement (response/resolution target by priority).,SLA,"SBU/ARL/Import, Sales, Delivery & Collections.md"
+AAFL,aafl,Defined term,new_core,,,Agro Feed,AAFL,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md
+SKU,sku,Defined term,existing,SKU,canonical,"Akij Cement OPC , Akij Cement OPC Pasting,Akij Cement PCC(MES),Akij Cement PCC CEM-II(A-M), Akij Cement PCC Stitch -2 Ply",SKU,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md
+RM,rm,Defined term,new_core,,,"Raw Material (Clinker, Gypsum,Limestone,Slag,Grinding Aid)",RM,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md
+PM,pm,Defined term,new_core,,,"Packaging Material (e.g., Bag, Thread, Label, Ink).",PM,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md; [DRAFT]_Process-SOP/36 - Asset-to-Reliability.md
+MT,mt,Defined term,new_core,,,Metric Ton (The primary unit of mass measurement used across AIL planning).,MT,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md
+MPS,mps,Defined term,new_core,,,"Master Production Schedule, the day-wise production plan",MPS,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md
+OEE,oee,Defined term,new_core,,,Overall Equipment Effectiveness (Source for production and downtime logging).,OEE,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md
+NPT,npt,Defined term,new_core,,,Non-Productive Time,NPT,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md
+Days of Stock,daysstock,Defined term,new_core,,,Closing Stock (CUM) / Average Daily Consumption (CUM),,SBU/Akij Agro Feed Ltd/Production/Production Planning System SOP –.md
+CCP (Critical Control Point),ccp,Defined term,new_core,,,"A step at which control is essential to prevent, eliminate, or reduce a food/feed safety hazard to an acceptable level.",CCP,"SBU/Akij Agro Feed Ltd/QC/CCP (Critical Control Point)- A step at which control is essential to prevent, eliminate, or reduce a food-feed safety hazard to an acceptable level.md; SBU/Akij Agro Feed Ltd/QC/Validation and Verification Procedure.md"
+Critical Limit,criticallimit,Defined term,new_core,,,"A maximum and/or minimum value to which a biological, chemical, or physical parameter must be controlled at a CCP.",,"SBU/Akij Agro Feed Ltd/QC/CCP (Critical Control Point)- A step at which control is essential to prevent, eliminate, or reduce a food-feed safety hazard to an acceptable level.md"
+Deviation,deviation,Defined term,new_core,,,Failure to meet a critical limit.,,"SBU/Akij Agro Feed Ltd/QC/CCP (Critical Control Point)- A step at which control is essential to prevent, eliminate, or reduce a food-feed safety hazard to an acceptable level.md"
+Corrective Action,correctiveaction,Defined term,new_core,,,Procedures taken when a deviation occurs at a CCP.,,"SBU/Akij Agro Feed Ltd/QC/CCP (Critical Control Point)- A step at which control is essential to prevent, eliminate, or reduce a food-feed safety hazard to an acceptable level.md"
+Environmental Monitoring (EM),environmentalmonitoring,Defined term,new_core,,,"The systematic sampling and analysis of environmental sites for the presence of contaminants (e.g., bacteria, mold, chemical residue).",EM,SBU/Akij Agro Feed Ltd/QC/Environmental Monitoring Procedure.md
+Indicator Organisms,indicatororganisms,Defined term,new_core,,,"Microorganisms such as total plate count (TPC), coliforms, or mold used to assess hygienic conditions.",,SBU/Akij Agro Feed Ltd/QC/Environmental Monitoring Procedure.md
+Critical Zones,criticalzones,Defined term,new_core,,,,,SBU/Akij Agro Feed Ltd/QC/Environmental Monitoring Procedure.md
+Zone 1,zone1,Defined term,new_core,,,"Direct contact surfaces (e.g., mixer paddles, chutes)",,SBU/Akij Agro Feed Ltd/QC/Environmental Monitoring Procedure.md
+Zone 2,zone2,Defined term,new_core,,,"Surfaces adjacent to product contact (e.g., control panels, hoppers)",,SBU/Akij Agro Feed Ltd/QC/Environmental Monitoring Procedure.md
+Zone 3,zone3,Defined term,new_core,,,"Non-contact areas (e.g., floors, drains, walls)",,SBU/Akij Agro Feed Ltd/QC/Environmental Monitoring Procedure.md
+Food Defense,fooddefense,Defined term,new_core,,,Protection of feed/food products from intentional adulteration or sabotage.,,SBU/Akij Agro Feed Ltd/QC/Food Defense Procedure.md
+TACCP,taccp,Defined term,new_core,,,Threat Assessment Critical Control Point – systematic approach to identifying and managing threats from intentional acts.,TACCP,SBU/Akij Agro Feed Ltd/QC/Food Defense Procedure.md
+Adulteration,adulteration,Defined term,new_core,,,Intentional contamination of product to cause harm or economic loss.,,SBU/Akij Agro Feed Ltd/QC/Food Defense Procedure.md
+Hazard,hazard,Defined term,new_core,,,"A biological, chemical, or physical agent in feed with the potential to cause harm.",,SBU/Akij Agro Feed Ltd/QC/Hazard Analysis Procedure.md
+Risk,risk,Defined term,new_core,,,The combination of the likelihood and severity of a hazard.,,SBU/Akij Agro Feed Ltd/QC/Hazard Analysis Procedure.md
+Significant Hazard,significanthazard,Defined term,new_core,,,A hazard that requires control through a CCP or OPRP due to high risk.,,SBU/Akij Agro Feed Ltd/QC/Hazard Analysis Procedure.md
+OPRP (Operational Prerequisite Program),oprp,Defined term,new_core,,,Essential control measure managed via PRPs to reduce feed safety risk.,OPRP,SBU/Akij Agro Feed Ltd/QC/Hazard Analysis Procedure.md; SBU/Akij Agro Feed Ltd/QC/Validation and Verification Procedure.md
+Traceability,traceability,Defined term,new_core,,,"The ability to track any feed, food, substance, or ingredient through all stages of production, processing, and distribution.",,SBU/Akij Agro Feed Ltd/QC/Traceability Procedure.md
+Forward Traceability,forwardtraceability,Defined term,new_core,,,Tracking finished goods from production to distribution/customers.,,SBU/Akij Agro Feed Ltd/QC/Traceability Procedure.md
+Backward Traceability,backwardtraceability,Defined term,new_core,,,"Tracking raw materials, ingredients, and packaging materials used in a product batch.",,SBU/Akij Agro Feed Ltd/QC/Traceability Procedure.md
+Batch/Lot Number,batch/lotnumber,Defined term,new_core,,,A unique code assigned to a specific quantity of product produced under uniform conditions.,,SBU/Akij Agro Feed Ltd/QC/Traceability Procedure.md
+Validation,validation,Defined term,new_core,,,Obtaining evidence that control measures **are capable** of effectively controlling identified hazards **before implementation**.,,SBU/Akij Agro Feed Ltd/QC/Validation and Verification Procedure.md
+Verification,verification,Defined term,new_core,,,Activities to confirm that the HACCP system and its components are **functioning as intended** on an **ongoing basis**.,,SBU/Akij Agro Feed Ltd/QC/Validation and Verification Procedure.md
+Control Measures,controlmeasures,Defined term,new_core,,,"Actions taken to prevent, eliminate, or reduce feed safety hazards.",,SBU/Akij Agro Feed Ltd/QC/Validation and Verification Procedure.md
+PRP,prp,Defined term,new_core,,,Prerequisite Program,PRP,SBU/Akij Agro Feed Ltd/QC/Validation and Verification Procedure.md
+Recall,recall,Defined term,new_core,,,The process of removing a potentially unsafe product from the market.,,SBU/Akij Agro Feed Ltd/Sales/Product Recall Procedure.md
+Withdrawal,withdrawal,Defined term,new_core,,,The removal of a product from the supply chain (not yet sold to the consumer).,,SBU/Akij Agro Feed Ltd/Sales/Product Recall Procedure.md
+Affected Product,affectedproduct,Defined term,new_core,,,Any lot or batch that may pose health risks or does not comply with safety standards.,,SBU/Akij Agro Feed Ltd/Sales/Product Recall Procedure.md
+Mock Recall,mockrecall,Defined term,new_core,,,A test of the company’s recall capability.,,SBU/Akij Agro Feed Ltd/Sales/Product Recall Procedure.md
+Carrier,carrier,Defined term,new_core,,,A third-party service provider who transports cement through waterway/lighter vessel/trawler/troller.,,SBU/Akij Cement Company Ltd/Logistic & Distribution/Transshipment Carrier Demurrage & Loss Recovery Policy.md
+Demurrage Account,demurrageaccount,Defined term,new_core,,,An internal ledger account maintained to record claims for loss/damage caused during transport.,,SBU/Akij Cement Company Ltd/Logistic & Distribution/Transshipment Carrier Demurrage & Loss Recovery Policy.md
+Valuation Report,valuationreport,Defined term,new_core,,,"The financial estimation of loss due to accident/natural calamity, jointly assessed and documented.",,SBU/Akij Cement Company Ltd/Logistic & Distribution/Transshipment Carrier Demurrage & Loss Recovery Policy.md
+RMC,rmc,Defined term,new_core,,,Fine Cement,RMC,SBU/Akij Cement Company Ltd/Production/Production Planning System SOP –.md
+Non-Conforming (NC) Product,nonconformingproduct,Defined term,new_core,,,"Any product that fails to meet established specifications, legal requirements, or customer standards.",NC,SBU/Akij Essential Ltd/AEL Mustard Oil/Production/SOP for NC Product Handling.md
+Warehouse/Production Staff,warehouse/productionstaff,Defined term,new_core,,,Identify and report NC products immediately.,,SBU/Akij Essential Ltd/AEL Mustard Oil/Production/SOP for NC Product Handling.md
+AEL,ael,Defined term,new_core,,,Akij Essential Ltd.,AEL,SBU/Akij Essential Ltd/Monowara Rice Mill Ltd/Production/Akij Essential Ltd. (AEL Rice) SOP - Production Planning System.md
+MRML,mrml,Defined term,new_core,,,Monowara Rice Mills Ltd.,MRML,SBU/Akij Essential Ltd/Monowara Rice Mill Ltd/Production/Akij Essential Ltd. (AEL Rice) SOP - Production Planning System.md
+FAL,fal,Defined term,new_core,,,Fariq Agro Ltd.,FAL,SBU/Akij Essential Ltd/Monowara Rice Mill Ltd/Production/Akij Essential Ltd. (AEL Rice) SOP - Production Planning System.md
+SCR,scr,Defined term,new_core,,,Stock Coverage Ratio (Closing Stock / Average Daily Consumption),SCR,SBU/Akij Essential Ltd/Monowara Rice Mill Ltd/Production/Akij Essential Ltd. (AEL Rice) SOP - Production Planning System.md
+Complaint,complaint,Defined term,new_core,,,A customer-reported non-conformance against product specification or expectation,,SBU/Akij Essential Ltd/QC/Customer Complaint Handling SOP.md
+Critical Complaint,criticalcomplaint,Defined term,new_core,,,Involves food safety risk or regulatory non-compliance.,,SBU/Akij Essential Ltd/QC/Customer Complaint Handling SOP.md
+Major Complaint,majorcomplaint,Defined term,new_core,,,Impacts quality but not food safety.,,SBU/Akij Essential Ltd/QC/Customer Complaint Handling SOP.md
+Minor Complaint,minorcomplaint,Defined term,new_core,,,Aesthetic or service issue with low impact.,,SBU/Akij Essential Ltd/QC/Customer Complaint Handling SOP.md
+Document,document,Defined term,new_core,,,"Controlled information (SOP, WI, forms).",,SBU/Akij Essential Ltd/QC/SOP for Document Control Policy.md
+Revision Number,revisionnumber,Defined term,new_core,,,Version of the document.,,SBU/Akij Essential Ltd/QC/SOP for Document Control Policy.md
+Master Document List (MDL),masterdocumentlist,Defined term,new_core,,,Master record listing all documents and versions.,MDL,SBU/Akij Essential Ltd/QC/SOP for Document Control Policy.md
+SMS,sms,Defined term,new_core,,,Steel Melting Shop (Where scrap is melted to form steel billets).,SMS,SBU/Akij Ispat Ltd/Production/Production Planning System SOP –.md
+Money Laundering,moneylaundering,Defined term,new_core,,,The process of making illegally-gained proceeds appear legal.,,SBU/Akij Logistic Ltd/Compiance/Regulatory Framework.md
+Suspicious Transaction,suspicioustransaction,Defined term,new_core,,,Any transaction that does not have a clear economic or lawful purpose or deviates from normal customs/trade practices.,,SBU/Akij Logistic Ltd/Compiance/Regulatory Framework.md
+Customer Due Diligence (CDD),customerduediligence,Defined term,new_core,,,Measures taken to verify the identity and legitimacy of clients and their transactions.,CDD,SBU/Akij Logistic Ltd/Compiance/Regulatory Framework.md
+Standard payment terms,standardpaymentterms,Defined term,new_core,,,*Net 15 / Net 30 days** from invoice date.,,SBU/Akij Logistic Ltd/Revenue/Air Cargo Operations Credit Policy.md
+CUM / M3,cum/m3,Defined term,new_core,,,"Cubic Metre, the standard planning unit of measure",,SBU/Akij Ready Mix Concrete Ltd/Production/Akij Ready Mix Concrete Ltd. (ARMCL) SOP - Production Planning System.md
+CFT,cft,Defined term,new_core,,,"Cubic Feet, the unit used in the sales plan (1 CFT = 0.0283168 CUM)",CFT,SBU/Akij Ready Mix Concrete Ltd/Production/Akij Ready Mix Concrete Ltd. (ARMCL) SOP - Production Planning System.md
+Enterprise Risk Management (ERM),enterpriseriskmanagement,Defined term,new_core,,,"A holistic, organization-wide process for identifying, assessing, managing, and monitoring risks.",ERM,Role register; SBU/Akij Ready Mix Concrete Ltd/QHSE/Enterprise Risk Management Guideline & Policy For Internal Control and Audit.md
+Internal Control,internalcontrol,Defined term,new_core,,,"The policies, procedures, and activities designed to provide reasonable assurance that objectives are achieved and risks are managed.",,SBU/Akij Ready Mix Concrete Ltd/QHSE/Enterprise Risk Management Guideline & Policy For Internal Control and Audit.md
+Risk Owner,riskowner,Defined term,new_core,,,The individual or department accountable for managing a specific risk.,,SBU/Akij Ready Mix Concrete Ltd/QHSE/Enterprise Risk Management Guideline & Policy For Internal Control and Audit.md
+CAPA,capa,Defined term,new_core,,,Corrective and Preventive Action taken to resolve root causes.,CAPA,SBU/Blue Pill Ltd/Customer Service/Customer Complaint Handling SOP for IT Services.md
+QMS,qms,Defined term,new_core,,,Quality Management System,QMS,SBU/Blue Pill Ltd/Customer Service/IT Service Ticketing System Policy and SOP.md
+SOP,sop,Defined term,existing,SOP,alias/legacy/synonym,Standard Operating Procedure,SOP,SBU/Blue Pill Ltd/Customer Service/IT Service Ticketing System Policy and SOP.md
+CM,cm,Defined term,new_core,,,Corrective Maintenance - repair or restoration after a failure,CM,SBU/Blue Pill Ltd/Customer Service/IT Service Ticketing System Policy and SOP.md
+RFC,rfc,Defined term,new_core,,,"Request for Change - formal request to modify a system, configuration, or service",RFC,SBU/Blue Pill Ltd/Customer Service/IT Service Ticketing System Policy and SOP.md
+Internal Communication,internalcommunication,Defined term,new_core,,,"Exchange of information within the organization (management, employees, departments).",,SBU/Blue Pill Ltd/HR & Admin/SOP of Internal and External Communication & Records Management (2).md
+External Communication,externalcommunication,Defined term,new_core,,,"Communication with external stakeholders (candidates, government bodies, vendors, consultants, auditors, etc.).",,SBU/Blue Pill Ltd/HR & Admin/SOP of Internal and External Communication & Records Management (2).md
+Confidential Records,confidentialrecords,Defined term,new_core,,,"Documents that contain personal, financial, or legal employee/organizational data.",,SBU/Blue Pill Ltd/HR & Admin/SOP of Internal and External Communication & Records Management (2).md
+LC,lc,Defined term,existing,LC (Letter of Credit),canonical,Letter of Credit (letter of credit (LC)).,LC,SBU/Blue Pill Ltd/Supply Chain/Import SOP (1).md
+HS Code,hscode,Defined term,new_core,,,Harmonized System Code for product classification.,,SBU/Blue Pill Ltd/Supply Chain/Import SOP (1).md
+BTRC Compliance,btrccompliance,Defined term,new_core,,,Bangladesh Telecommunication Regulatory Commission guidelines for ICT imports.,,SBU/Blue Pill Ltd/Supply Chain/Import SOP (1).md
+DOA,doa,Defined term,existing,DoA,alias/legacy/synonym,Delegation of Authority,DOA,SBU/Nobayan Traders/Delegation Of Authority (DOA) Draft.md
+Import Trading,importtrading,Defined term,new_core,,,Purchase of goods from overseas suppliers and trading,,SBU/Nobayan Traders/Delegation Of Authority (DOA) Draft.md
+Local Trading,localtrading,Defined term,new_core,,,Domestic purchase and sales of goods,,SBU/Nobayan Traders/Delegation Of Authority (DOA) Draft.md
+Exposure,exposure,Defined term,new_core,,,"The total financial risk the company carries due to open transactions, price movements, credit, inventory exposure, currency expouser and operational factors.",,SBU/Nobayan Traders/Delegation Of Authority (DOA) Draft.md
+Other Supplier,othersupplier,Defined term,new_core,,,"3.5 Other Supplier: Airlines portal, Other OTA or Agency’s. “Other Supplier” refers to any external",,SBU/South Asia Travel and Hajj agency/SOP – Reservation & Ticketing.md
+Lead,lead,Defined term,new_core,,,A captured but unqualified contact/interest (`sms` lead),,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+Qualified Lead,qualifiedlead,Defined term,new_core,,,"A lead whose name, mobile number, requirement, travel date, budget, passenger count, and segment have been verified.",,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+B2C,b2c,Defined term,existing,B2B / B2C,canonical,Business to Client: a direct passenger or family customer who usually takes a full package service.,B2C,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+B2G,b2g,Defined term,new_core,,,"Business to Group Leader: a group leader who manages a group of passengers and takes visa, ticket, or package services.",B2G,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+B2B,b2b,Defined term,existing,B2B / B2C,canonical,"Business to Business: another travel agency (usually from South Asia) purchasing visa, ticket, hotel, transport, or package services.",B2B,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+MR,mr,Defined term,new_core,,,Money Receipt: an official payment receipt issued by the Finance department as proof of customer payment.,MR,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+PNR,pnr,Defined term,new_core,,,Passenger Name Record: airline booking reference code used for flight confirmation.,PNR,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+Itinerary,itinerary,Defined term,new_core,,,"Travel schedule including flight details, hotel arrangements, transfers, Ziyarah plans, and return journey plan.",,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+Service Handover,servicehandover,Defined term,new_core,,,"The process of transferring verified customer information from Sales to Finance, Visa, Ticketing, or Operations teams.",,SBU/South Asia Travel and Hajj agency/Sales and Marketing Operations SOP –.md
+CR / RFC,cr/rfc,Defined term,new_core,,,"Change Request / Request for Change - formal request to modify ERP functionality, configuration, data rules or integrations.",,SBU/iBos/Software Engineering/ERP Change Request (CR) Policy.md
+CAB,cab,Defined term,new_core,,,Change Advisory Board - authority body that reviews and approves/rejects changes.,CAB,SBU/iBos/Software Engineering/ERP Change Request (CR) Policy.md
+UAT,uat,Defined term,new_core,,,User Acceptance Test - business validation before production deployment.,UAT,SBU/iBos/Software Engineering/ERP Change Request (CR) Policy.md
+Release,release,Defined term,new_core,,,A packaged set of approved changes deployed to production in a defined window.,,SBU/iBos/Software Engineering/ERP Change Request (CR) Policy.md
+Emergency Change,emergencychange,Defined term,new_core,,,"A change required to restore service or prevent major business/financial impact, executed with expedited approval.",,SBU/iBos/Software Engineering/ERP Change Request (CR) Policy.md
+MD Sir,mdsir,Defined term,new_core,,,"Managing Director, program Sponsor and final approver.",,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+PRC,prc,Defined term,new_core,,,"- Finding: ""PRC"" is defined as ""Policy & Review Committee"", which does not match the authoritative ToR name (""Review Committee"") nor the full committee title used in the governance architecture. ""ManCom — Management Committee"" is defined but never used in the body.",PRC,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+Program Coordinator,programcoordinator,Defined term,new_core,,,ISMS and IT Compliance role running the tracker and cadence.,,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+Workstream (WS),workstream,Defined term,new_core,,,"a logical phase: WS1 Process ID, WS2 SOP Collection, WS3 Validation, WS4 Segregation, WS5 System Control, WS6 People/Ethics, WS7 Monitoring, WS8 HR Enforcement; plus INT (Integration) and FIN (Finalisation).",WS,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+System control,systemcontrol,Defined term,new_core,,,"control enforced by IT (business rules, workflows, approvals, audit trail).",,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+People control,peoplecontrol,Defined term,new_core,,,"control enforced by ethics/behaviour (values, conduct, monitoring, HR action).",,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+RACI,raci,Defined term,existing,RACI,canonical,Responsible / Accountable / Consulted / Informed.,RACI,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+TNA,tna,Defined term,existing,TNA,alias/legacy/synonym,Training Needs Analysis.,TNA,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+Deliverable,deliverable,Defined term,new_core,,,"a named output recorded in the Deliverables Register with owner, reviewer, approver and due date.",,[DRAFT]_Process-SOP/00 - Team Operating SOP — Social Compliance & Ethics Program.md
+Requisition,requisition,Defined term,existing,Requisition,canonical,approved demand for a headcount against a budgeted position.,,[DRAFT]_Process-SOP/01 - Source-to-Hire.md
+Position,position,Defined term,existing,Position,canonical,a budgeted job slot in position master.,,[DRAFT]_Process-SOP/01 - Source-to-Hire.md
+Employee Master,employeemaster,Defined term,new_core,,,single record in employee master record.,,[DRAFT]_Process-SOP/01 - Source-to-Hire.md
+ManCom,mancom,Defined term,new_core,,,Management Committee.,,[DRAFT]_Process-SOP/01 - Source-to-Hire.md
+CPO,cpo,Defined term,new_core,,,Chief People Officer.,CPO,Role register; [DRAFT]_Process-SOP/01 - Source-to-Hire.md
+Probation / Confirmation,probation/confirmation,Defined term,new_core,,,trial period and formal regularisation of employment.,,[DRAFT]_Process-SOP/02 - Hire-to-Retire.md
+Separation,separation,Defined term,existing,Separation,alias/legacy/synonym,"resignation, retirement, or termination.",,[DRAFT]_Process-SOP/02 - Hire-to-Retire.md
+Clearance,clearance,Defined term,new_core,,,no-dues process before final settlement.,,[DRAFT]_Process-SOP/02 - Hire-to-Retire.md
+Final Settlement,finalsettlement,Defined term,new_core,,,computation and payment of terminal dues.,,[DRAFT]_Process-SOP/02 - Hire-to-Retire.md
+Service Request (SR),servicerequest,Defined term,new_core,,,a logged request for an admin service in `com`/`dbo`.,SR,[DRAFT]_Process-SOP/03 - Admin Service Management.md
+Assignment,assignment,Defined term,new_core,,,routing of a request to the accountable facility/service owner.,,[DRAFT]_Process-SOP/03 - Admin Service Management.md
+Asset,asset,Defined term,new_core,,,a recordable physical item in asset master.,,[DRAFT]_Process-SOP/03 - Admin Service Management.md
+Incident,incident,Defined term,new_core,,,an unplanned interruption or reduction in service quality.,,[DRAFT]_Process-SOP/04 - Request-to-Resolve (Service Mgmt).md
+Triage,triage,Defined term,new_core,,,initial categorisation and prioritisation of a ticket.,,[DRAFT]_Process-SOP/04 - Request-to-Resolve (Service Mgmt).md
+Escalation,escalation,Defined term,new_core,,,routing a ticket to a higher support tier or authority.,,[DRAFT]_Process-SOP/04 - Request-to-Resolve (Service Mgmt).md
+Root-Cause Analysis (RCA),rootcauseanalysis,Defined term,new_core,,,investigation of the underlying cause of a recurring incident.,RCA,[DRAFT]_Process-SOP/04 - Request-to-Resolve (Service Mgmt).md
+ITIL,itil,Defined term,new_core,,,IT Infrastructure Library service-management framework.,ITIL,[DRAFT]_Process-SOP/04 - Request-to-Resolve (Service Mgmt).md
+JML,jml,Defined term,new_core,,,Join / Move / Leaver (the events that trigger access changes).,JML,[DRAFT]_Process-SOP/05 - Access-to-Audit (Identity & Security).md
+RBAC,rbac,Defined term,new_core,,,Role-Based Access Control.,RBAC,[DRAFT]_Process-SOP/05 - Access-to-Audit (Identity & Security).md
+Least Privilege,leastprivilege,Defined term,new_core,,,granting only the access required to perform a role.,,[DRAFT]_Process-SOP/05 - Access-to-Audit (Identity & Security).md
+Segregation of Duties (SoD),segregationduties,Defined term,existing,SoD,alias/legacy/synonym,preventing a single user from holding conflicting duties.,,[DRAFT]_Process-SOP/05 - Access-to-Audit (Identity & Security).md
+Access Review,accessreview,Defined term,new_core,,,periodic re-certification of user access.,,[DRAFT]_Process-SOP/05 - Access-to-Audit (Identity & Security).md
+Provisioning / Deprovisioning,provisioning/deprovisioning,Defined term,new_core,,,grant and revocation of access.,,[DRAFT]_Process-SOP/05 - Access-to-Audit (Identity & Security).md
+Change,change,Defined term,new_core,,,"an addition, modification, or removal affecting applications or data.",,[DRAFT]_Process-SOP/06 - Plan-to-Deploy (Apps & Data).md
+Version Control,versioncontrol,Defined term,new_core,,,management of changes to source and configuration in a repository.,,[DRAFT]_Process-SOP/06 - Plan-to-Deploy (Apps & Data).md
+Backup/Restore,backup/restore,Defined term,new_core,,,point-in-time protection and recovery of data.,,[DRAFT]_Process-SOP/06 - Plan-to-Deploy (Apps & Data).md
+Data Governance,datagovernance,Defined term,new_core,,,"policies controlling data quality, access, and lifecycle.",,[DRAFT]_Process-SOP/06 - Plan-to-Deploy (Apps & Data).md
+Deployment,deployment,Defined term,new_core,,,controlled release of a change into production.,,[DRAFT]_Process-SOP/06 - Plan-to-Deploy (Apps & Data).md
+GL,gl,Defined term,new_core,,,General Ledger (general ledger).,GL,[DRAFT]_Process-SOP/07 - Record-to-Report.md
+Journal,journal,Defined term,new_core,,,an accounting entry in accounting journal.,,[DRAFT]_Process-SOP/07 - Record-to-Report.md
+Sub-ledger,subledger,Defined term,new_core,,,a detail ledger (AP/AR/inventory) that posts summarised entries to the GL.,,[DRAFT]_Process-SOP/07 - Record-to-Report.md
+Accrual,accrual,Defined term,new_core,,,Recognition of scheme/commission liability before settlement,,[DRAFT]_Process-SOP/07 - Record-to-Report.md
+Intercompany Reconciliation,intercompanyreconciliation,Defined term,new_core,,,matching balances between ARL entities.,,[DRAFT]_Process-SOP/07 - Record-to-Report.md
+Trial Balance (TB),trialbalance,Defined term,new_core,,,summary of all GL balances.,TB,[DRAFT]_Process-SOP/07 - Record-to-Report.md
+Financial Statements (FS),financialstatements,Defined term,new_core,,,the statutory and management reports prepared from the TB.,FS,[DRAFT]_Process-SOP/07 - Record-to-Report.md
+Period Lock,periodlock,Defined term,new_core,,,closure of a posting period against further edits.,,[DRAFT]_Process-SOP/07 - Record-to-Report.md
+FP&A,fp&,Defined term,new_core,,,Financial Planning & Analysis.,FP&A,[DRAFT]_Process-SOP/08 - Plan-to-Perform (FP&A).md
+Budget,budget,Defined term,new_core,,,"Approved, time-phased allocation of resources to a cost/profit centre.",,[DRAFT]_Process-SOP/08 - Plan-to-Perform (FP&A).md
+Forecast,forecast,Defined term,new_core,,,Re-projection of expected full-year outcome based on actuals + expected future.,,[DRAFT]_Process-SOP/08 - Plan-to-Perform (FP&A).md
+Variance,variance,Defined term,new_core,,,Difference between budget/forecast and actual.,,[DRAFT]_Process-SOP/08 - Plan-to-Perform (FP&A).md
+Cost Centre,costcentre,Defined term,existing,Cost Centre,canonical,cost centre record that accumulates costs under a responsible owner.,,[DRAFT]_Process-SOP/08 - Plan-to-Perform (FP&A).md
+Profit Centre,profitcentre,Defined term,new_core,,,profit centre record used for segment profitability.,,[DRAFT]_Process-SOP/08 - Plan-to-Perform (FP&A).md
+Controlling Unit,controllingunit,Defined term,new_core,,,controlling unit organisational controlling entity.,,[DRAFT]_Process-SOP/08 - Plan-to-Perform (FP&A).md
+Income Tax,incometax,Defined term,new_core,,,Corporate income tax and advance income tax (AIT) configuration.,,[DRAFT]_Process-SOP/09 - Plan-to-Configure (Tax Setup & Governance).md
+Tax Code,taxcode,Defined term,new_core,,,"A configured record that determines rate, applicability, and GL mapping.",,[DRAFT]_Process-SOP/09 - Plan-to-Configure (Tax Setup & Governance).md
+NBR,nbr,Defined term,new_core,,,"National Board of Revenue, Bangladesh.",NBR,[DRAFT]_Process-SOP/09 - Plan-to-Configure (Tax Setup & Governance).md
+Tax Master,taxmaster,Defined term,new_core,,,"The controlled set of tax codes, rates, and mappings.",,[DRAFT]_Process-SOP/09 - Plan-to-Configure (Tax Setup & Governance).md
+CoA,coa,Defined term,new_core,,,Chart of Accounts. **DoA** — Delegation of Authority. **PRC** — Process Review Committee.,COA,[DRAFT]_Process-SOP/09 - Plan-to-Configure (Tax Setup & Governance).md
+Return,return,Defined term,new_core,,,"Periodic statutory declaration (VAT return, withholding return, income tax return) filed to NBR.",,[DRAFT]_Process-SOP/10 - Transact-to-File (Compliance Operations).md
+Treasury Deposit,treasurydeposit,Defined term,new_core,,,"Deposit of collected/withheld tax to the government exchequer, recorded in tax treasury deposit.",,[DRAFT]_Process-SOP/10 - Transact-to-File (Compliance Operations).md
+Input VAT / Output VAT,inputvat/outputvat,Defined term,new_core,,,VAT on purchases vs VAT on sales.,,[DRAFT]_Process-SOP/10 - Transact-to-File (Compliance Operations).md
+Assessment Year,assessmentyear,Defined term,new_core,,,The statutory year to which a tax demand relates.,,"[DRAFT]_Process-SOP/11 - Audit-to-Optimize (Defense, Savings & Growth).md"
+Demand Ledger,demandledger,Defined term,new_core,,,Register of all tax demands and refunds per assessment year per SBU.,,"[DRAFT]_Process-SOP/11 - Audit-to-Optimize (Defense, Savings & Growth).md"
+Appeal,appeal,Defined term,new_core,,,Formal challenge to an assessment before the appellate authority.,,"[DRAFT]_Process-SOP/11 - Audit-to-Optimize (Defense, Savings & Growth).md"
+Tribunal / High Court,tribunal/highcourt,Defined term,new_core,,,Forums for tax dispute resolution in Bangladesh.,,"[DRAFT]_Process-SOP/11 - Audit-to-Optimize (Defense, Savings & Growth).md"
+Savings/Optimization,savings/optimization,Defined term,new_core,,,Legitimate reduction of tax outflow through compliant planning.,,"[DRAFT]_Process-SOP/11 - Audit-to-Optimize (Defense, Savings & Growth).md"
+Cash Flow Forecast,cashflowforecast,Defined term,new_core,,,Projection of inflows/outflows recorded in cash-flow forecast.,,[DRAFT]_Process-SOP/12 - Forecast-to-Fund (Liquidity).md
+Shortfall / Excess,shortfall/excess,Defined term,new_core,,,Projected deficit or surplus against the liquidity buffer.,,[DRAFT]_Process-SOP/12 - Forecast-to-Fund (Liquidity).md
+Fund Positioning,fundpositioning,Defined term,new_core,,,Allocation of cash across accounts to optimise balance and minimise cost.,,[DRAFT]_Process-SOP/12 - Forecast-to-Fund (Liquidity).md
+Liquidity Ratio,liquidityratio,Defined term,new_core,,,Current/quick ratio and days-of-cash coverage metrics.,,[DRAFT]_Process-SOP/12 - Forecast-to-Fund (Liquidity).md
+Drawdown,drawdown,Defined term,new_core,,,Disbursement of loan proceeds to the borrower's account.,,[DRAFT]_Process-SOP/13 - Source-to-Settle (Financing).md
+Utilisation,utilisation,Defined term,existing,Utilisation,canonical,Application of borrowed funds to the approved purpose.,,[DRAFT]_Process-SOP/13 - Source-to-Settle (Financing).md
+Loan Limit,loanlimit,Defined term,new_core,,,Sanctioned borrowing ceiling recorded in loan limit.,,[DRAFT]_Process-SOP/13 - Source-to-Settle (Financing).md
+Covenant,covenant,Defined term,new_core,,,Financial or non-financial condition attached to the facility.,,[DRAFT]_Process-SOP/13 - Source-to-Settle (Financing).md
+Intercompany Funding,intercompanyfunding,Defined term,new_core,,,Borrowing/lending between group SBUs.,,[DRAFT]_Process-SOP/13 - Source-to-Settle (Financing).md
+Payment Request,paymentrequest,Defined term,new_core,,,Approval workflow record in payment request.,,[DRAFT]_Process-SOP/14 - Pay & Protect (Payments & Insurance).md
+3-way Match,3waymatch,Defined term,new_core,,,"Reconciliation of PO, receipt (GRN), and invoice before payment.",,[DRAFT]_Process-SOP/14 - Pay & Protect (Payments & Insurance).md
+Disbursement,disbursement,Defined term,new_core,,,Actual release of funds from bank account.,,[DRAFT]_Process-SOP/14 - Pay & Protect (Payments & Insurance).md
+Marine Insurance,marineinsurance,Defined term,new_core,,,"Coverage for goods in transit/import, recorded in insurance record.",,[DRAFT]_Process-SOP/14 - Pay & Protect (Payments & Insurance).md
+Fire / Asset Insurance,fire/assetinsurance,Defined term,new_core,,,Coverage for fixed assets and facilities.,,[DRAFT]_Process-SOP/14 - Pay & Protect (Payments & Insurance).md
+Takaful,takaful,Defined term,new_core,,,Shariah-compliant insurance arrangement.,,[DRAFT]_Process-SOP/14 - Pay & Protect (Payments & Insurance).md
+AR,ar,Defined term,new_core,,,Accounts Receivable,AR,[DRAFT]_Process-SOP/15 - Order-to-Cash (Revenue Assurance).md
+CN / DN,cn/dn,Defined term,new_core,,,Credit Note / Debit Note,,[DRAFT]_Process-SOP/15 - Order-to-Cash (Revenue Assurance).md
+Revenue recognition,revenuerecognition,Defined term,new_core,,,Recording revenue when goods are delivered and control transfers to the customer,,[DRAFT]_Process-SOP/15 - Order-to-Cash (Revenue Assurance).md
+BP,bp,Defined term,new_core,,,Business Partner (customer master in `prt`),BP,[DRAFT]_Process-SOP/16 - Customer-to-Credit (Credit Mgmt).md
+KYC,kyc,Defined term,new_core,,,Know Your Customer (identity/verification checks),KYC,[DRAFT]_Process-SOP/16 - Customer-to-Credit (Credit Mgmt).md
+Credit limit,creditlimit,Defined term,new_core,,,Maximum permitted outstanding AR for a customer,,[DRAFT]_Process-SOP/16 - Customer-to-Credit (Credit Mgmt).md
+Credit terms,creditterms,Defined term,new_core,,,"Payment due date / credit period (e.g., net 30)",,[DRAFT]_Process-SOP/16 - Customer-to-Credit (Credit Mgmt).md
+Block,block,Defined term,new_core,,,Automatic order-release hold when limit is breached,,[DRAFT]_Process-SOP/16 - Customer-to-Credit (Credit Mgmt).md
+Ageing,ageing,Defined term,new_core,,,Classification of AR by days past due (30/60/90/180+),,[DRAFT]_Process-SOP/17 - Overdue-to-Recovery (Collections & Legal).md
+Dunning,dunning,Defined term,new_core,,,Systematic reminder/escalation to collect overdue amounts,,[DRAFT]_Process-SOP/17 - Overdue-to-Recovery (Collections & Legal).md
+Bounce / dishonour,bounce/dishonour,Defined term,new_core,,,Cheque returned unpaid (receivable cheque),,[DRAFT]_Process-SOP/17 - Overdue-to-Recovery (Collections & Legal).md
+Provisioning,provisioning,Defined term,new_core,,,Recognition of expected credit loss in `fin` GL,,[DRAFT]_Process-SOP/17 - Overdue-to-Recovery (Collections & Legal).md
+Legal notice / suit,legalnotice/suit,Defined term,new_core,,,Formal demand and court action (`legal case record*`),,[DRAFT]_Process-SOP/17 - Overdue-to-Recovery (Collections & Legal).md
+MQL / SQL,mql/sql,Defined term,new_core,,,Marketing-Qualified / Sales-Qualified Lead,,[DRAFT]_Process-SOP/18 - Lead-to-Order (Demand Generation).md
+Opportunity,opportunity,Defined term,new_core,,,A qualified lead with a potential deal value,,[DRAFT]_Process-SOP/18 - Lead-to-Order (Demand Generation).md
+Quote,quote,Defined term,new_core,,,A priced proposal (sales quotation),,[DRAFT]_Process-SOP/18 - Lead-to-Order (Demand Generation).md
+ROI,roi,Defined term,existing,ROI,canonical,Return on investment of marketing spend,ROI,[DRAFT]_Process-SOP/18 - Lead-to-Order (Demand Generation).md
+Territory,territory,Defined term,new_core,,,Sales geography/assignment (territory setup),,[DRAFT]_Process-SOP/18 - Lead-to-Order (Demand Generation).md
+Gate-pass,gatepass,Defined term,new_core,,,Authorised stock-movement document (gate pass),,[DRAFT]_Process-SOP/19 - Order-to-Cash (Fulfilment).md; [DRAFT]_Process-SOP/22 - Forecast-to-Deliver (Logistics Flow).md
+TAT,tat,Defined term,new_core,,,Turnaround Time.,TAT,[DRAFT]_Process-SOP/19 - Order-to-Cash (Fulfilment).md
+Pick/pack,pick/pack,Defined term,new_core,,,Retrieval and packaging of ordered goods,,[DRAFT]_Process-SOP/19 - Order-to-Cash (Fulfilment).md
+Delivery header,deliveryheader,Defined term,new_core,,,Delivery document (delivery record / outlet delivery record),,[DRAFT]_Process-SOP/19 - Order-to-Cash (Fulfilment).md
+Trade scheme,tradescheme,Defined term,new_core,,,A promotional/volume incentive offered to trade (dealers/distributors),,[DRAFT]_Process-SOP/20 - Scheme-to-Settlement (Trade Spend).md
+Commission,commission,Defined term,new_core,,,Payable to a commission agent per Sales Policy,,[DRAFT]_Process-SOP/20 - Scheme-to-Settlement (Trade Spend).md
+Claim,claim,Defined term,new_core,,,A dealer/agent request for scheme payout with supporting evidence,,[DRAFT]_Process-SOP/20 - Scheme-to-Settlement (Trade Spend).md
+Settlement,settlement,Defined term,new_core,,,Payment of a validated claim via `fin` AP,,[DRAFT]_Process-SOP/20 - Scheme-to-Settlement (Trade Spend).md
+Demand plan,demandplan,Defined term,new_core,,,Unconstrained forecast of customer demand,,[DRAFT]_Process-SOP/21 - Plan-to-Replenish (S&OP).md
+Supply plan,supplyplan,Defined term,new_core,,,Constrained plan of production/procurement capacity,,[DRAFT]_Process-SOP/21 - Plan-to-Replenish (S&OP).md
+Replenishment plan,replenishmentplan,Defined term,new_core,,,Net requirements → planned orders (MRP output),,[DRAFT]_Process-SOP/21 - Plan-to-Replenish (S&OP).md
+Safety stock,safetystock,Defined term,new_core,,,Buffer inventory to cover demand/supply variability,,[DRAFT]_Process-SOP/21 - Plan-to-Replenish (S&OP).md
+Forecast accuracy,forecastaccuracy,Defined term,new_core,,,Deviation of actuals vs forecast (MAPE/BIAS),,[DRAFT]_Process-SOP/21 - Plan-to-Replenish (S&OP).md
+DOT,dot,Defined term,new_core,,,Delivery on Time.,DOT,[DRAFT]_Process-SOP/22 - Forecast-to-Deliver (Logistics Flow).md
+Route,route,Defined term,new_core,,,a predefined sequence of territory/outlet stops in route master.,,[DRAFT]_Process-SOP/22 - Forecast-to-Deliver (Logistics Flow).md
+Demurrage,demurrage,Defined term,new_core,,,penalty for vehicle/container delay beyond the free period.,,[DRAFT]_Process-SOP/22 - Forecast-to-Deliver (Logistics Flow).md
+PR,pr,Defined term,new_core,,,Purchase Requisition (purchase requisition).,PR,[DRAFT]_Process-SOP/23 - Procure-to-Pay.md
+PO,po,Defined term,new_core,,,Purchase Order (purchase order).,PO,[DRAFT]_Process-SOP/23 - Procure-to-Pay.md; [DRAFT]_Process-SOP/34 - Plan-to-Produce.md
+RFQ/RFP,rfq/rfp,Defined term,new_core,,,Request for Quotation / Proposal.,RFQ_RFP,[DRAFT]_Process-SOP/23 - Procure-to-Pay.md
+SOD,sod,Defined term,existing,SoD,alias/legacy/synonym,Segregation of Duties.,SOD,[DRAFT]_Process-SOP/23 - Procure-to-Pay.md
+Vendor master,vendormaster,Defined term,new_core,,,the single source-of-truth record in the business-partner master / supplier master.,,[DRAFT]_Process-SOP/24 - Source-to-Contract (Vendor Lifecycle).md
+AVL,avl,Defined term,new_core,,,Approved Vendor List.,AVL,[DRAFT]_Process-SOP/24 - Source-to-Contract (Vendor Lifecycle).md
+Rating,rating,Defined term,existing,Rating,canonical,"periodic score (quality, delivery, cost, compliance) assigned to a vendor.",,[DRAFT]_Process-SOP/24 - Source-to-Contract (Vendor Lifecycle).md
+Put-away,putaway,Defined term,new_core,,,moving received goods to their assigned bin/location.,,[DRAFT]_Process-SOP/25 - Receipt-to-Issue (Stock Control).md
+Item request,itemrequest,Defined term,new_core,,,the item request authorisation to issue stock to a requesting department.,,[DRAFT]_Process-SOP/25 - Receipt-to-Issue (Stock Control).md
+Plant warehouse,plantwarehouse,Defined term,new_core,,,a storage location record in plant-warehouse mapping / warehouse master.,,[DRAFT]_Process-SOP/25 - Receipt-to-Issue (Stock Control).md
+Cycle count,cyclecount,Defined term,new_core,,,a periodic physical count of a subset of items to verify book accuracy.,,[DRAFT]_Process-SOP/25 - Receipt-to-Issue (Stock Control).md
+FIFO,fifo,Defined term,new_core,,,"First-In, First-Out valuation.",FIFO,[DRAFT]_Process-SOP/26 - Count-to-Provision (Valuation & SLOB).md
+Weighted average,weightedaverage,Defined term,new_core,,,valuation at average unit cost.,,[DRAFT]_Process-SOP/26 - Count-to-Provision (Valuation & SLOB).md
+Provision,provision,Defined term,new_core,,,a charge reducing inventory value to net realisable value.,,[DRAFT]_Process-SOP/26 - Count-to-Provision (Valuation & SLOB).md
+NRV,nrv,Defined term,new_core,,,Net Realisable Value.,NRV,[DRAFT]_Process-SOP/26 - Count-to-Provision (Valuation & SLOB).md
+Write-off,writeoff,Defined term,new_core,,,permanent removal of inventory value from the books.,,[DRAFT]_Process-SOP/26 - Count-to-Provision (Valuation & SLOB).md
+Indent,indent,Defined term,new_core,,,the import requisition/requirement.,,[DRAFT]_Process-SOP/27 - Indent-to-Import (LC Lifecycle).md
+PI,pi,Defined term,new_core,,,Proforma Invoice (proforma invoice (PI)).,PI,[DRAFT]_Process-SOP/27 - Indent-to-Import (LC Lifecycle).md
+Shipment,shipment,Defined term,new_core,,,the consignment record in shipment record.,,[DRAFT]_Process-SOP/27 - Indent-to-Import (LC Lifecycle).md
+Insurance,insurance,Defined term,new_core,,,marine/cargo cover in insurance record.,,[DRAFT]_Process-SOP/27 - Indent-to-Import (LC Lifecycle).md
+Clearing,clearing,Defined term,new_core,,,customs release and duty/TDS settlement.,,[DRAFT]_Process-SOP/27 - Indent-to-Import (LC Lifecycle).md
+Fleet,fleet,Defined term,new_core,,,all company vehicles recorded in vehicle master and linked as assets in asset master.,,[DRAFT]_Process-SOP/28 - Request-to-Service (Admin & Fleet).md
+Admin service request,adminservicerequest,Defined term,new_core,,,a logged demand for a facility/utility/administrative service.,,[DRAFT]_Process-SOP/28 - Request-to-Service (Admin & Fleet).md
+FCR,fcr,Defined term,new_core,,,First-contact resolution / first-call resolution.,FCR,[DRAFT]_Process-SOP/28 - Request-to-Service (Admin & Fleet).md
+KM,km,Defined term,new_core,,,kilometre reading used for fuel and maintenance tracking.,KM,[DRAFT]_Process-SOP/28 - Request-to-Service (Admin & Fleet).md
+Dispatch plan,dispatchplan,Defined term,new_core,,,consolidated load plan by route/vehicle generated from open deliveries.,,[DRAFT]_Process-SOP/29 - Dispatch-to-Delivery.md
+Trip closure,tripclosure,Defined term,new_core,,,"reconciliation of loaded, delivered, returned and damaged quantities for a vehicle run.",,[DRAFT]_Process-SOP/29 - Dispatch-to-Delivery.md
+Chalan,chalan,Defined term,new_core,,,delivery challan accompanying goods.,,[DRAFT]_Process-SOP/29 - Dispatch-to-Delivery.md
+Insight,insight,Defined term,new_core,,,A validated finding with a decision implication,,[DRAFT]_Process-SOP/30 - Insight-to-Strategy.md
+Intelligence,intelligence,Defined term,new_core,,,raw market/competitor/customer signals and data.,,[DRAFT]_Process-SOP/30 - Insight-to-Strategy.md
+Strategy,strategy,Defined term,new_core,,,an approved set of choices and actions to achieve an objective.,,Role & Process register; [DRAFT]_Process-SOP/30 - Insight-to-Strategy.md
+Prioritisation,prioritisation,Defined term,new_core,,,"ranking of research/strategy requests against value, urgency and alignment.",,[DRAFT]_Process-SOP/30 - Insight-to-Strategy.md
+KPI,kpi,Defined term,existing,KPI,alias/legacy/synonym,Key Performance Indicator used to track strategy outcomes.,KPI,[DRAFT]_Process-SOP/30 - Insight-to-Strategy.md
+Brief,brief,Defined term,new_core,,,the written requirement and objective for a campaign.,,[DRAFT]_Process-SOP/31 - Brief-to-Campaign (Concept-to-Cash).md
+Concept,concept,Defined term,new_core,,,the creative idea responding to the brief.,,[DRAFT]_Process-SOP/31 - Brief-to-Campaign (Concept-to-Cash).md
+ATL/BTL,atl/btl,Defined term,new_core,,,above-the-line / below-the-line marketing.,ATL_BTL,[DRAFT]_Process-SOP/31 - Brief-to-Campaign (Concept-to-Cash).md
+Brand consistency,brandconsistency,Defined term,new_core,,,adherence to the approved brand identity and messaging.,,[DRAFT]_Process-SOP/31 - Brief-to-Campaign (Concept-to-Cash).md
+Campaign,campaign,Defined term,new_core,,,"a time-bound, budgeted set of marketing activities.",,[DRAFT]_Process-SOP/31 - Brief-to-Campaign (Concept-to-Cash).md
+Availability check,availabilitycheck,Defined term,new_core,,,system control verifying budget − committed − actual before new commitment.,,[DRAFT]_Process-SOP/32 - Plan-to-Control (Budgetary Control).md
+Reallocation,reallocation,Defined term,new_core,,,transfer of budget between cost/profit centres or lines.,,[DRAFT]_Process-SOP/32 - Plan-to-Control (Budgetary Control).md
+Precosting (standard cost),precosting,Defined term,new_core,,,the planned material + overhead cost computed in product pre-costing record.,,[DRAFT]_Process-SOP/33 - Cost-to-Insight (Product Costing).md
+Overhead absorption,overheadabsorption,Defined term,new_core,,,"allocation of indirect cost to product via a defined basis (labour/machine hour, % of material).",,[DRAFT]_Process-SOP/33 - Cost-to-Insight (Product Costing).md
+Cost sheet,costsheet,Defined term,new_core,,,production cost sheet record of material + conversion cost for a production order,,[DRAFT]_Process-SOP/33 - Cost-to-Insight (Product Costing).md
+Routing,routing,Defined term,new_core,,,The defined sequence of operations/processes for a product,,[DRAFT]_Process-SOP/34 - Plan-to-Produce.md
+Gate-in-by-PO,gatepo,Defined term,new_core,,,Material issue against a production order recorded in gate-in (by PO),,[DRAFT]_Process-SOP/34 - Plan-to-Produce.md
+Yield,yield,Defined term,new_core,,,Ratio of good output to input; loss = input − good output,,[DRAFT]_Process-SOP/34 - Plan-to-Produce.md
+WIP,wip,Defined term,new_core,,,Work-in-Process,WIP,[DRAFT]_Process-SOP/34 - Plan-to-Produce.md
+Root Cause,rootcause,Defined term,new_core,,,"The fundamental cause that, when removed, prevents recurrence",,[DRAFT]_Process-SOP/35 - Issue-to-Resolution (Customer Quality).md
+Containment,containment,Defined term,new_core,,,Immediate action to stop further non-conforming product reaching the customer,,[DRAFT]_Process-SOP/35 - Issue-to-Resolution (Customer Quality).md
+QA/QC,qa/qc,Defined term,new_core,,,Quality Assurance / Quality Control,QA/QC; QA_QC,[DRAFT]_Process-SOP/35 - Issue-to-Resolution (Customer Quality).md
+Asset Master,assetmaster,Defined term,new_core,,,"The register of an asset in asset master with class, location, and criticality",,[DRAFT]_Process-SOP/36 - Asset-to-Reliability.md
+Health Check,healthcheck,Defined term,new_core,,,Periodic condition assessment recorded in asset health check,,[DRAFT]_Process-SOP/36 - Asset-to-Reliability.md
+MTBF,mtbf,Defined term,new_core,,,Mean Time Between Failures — average operating time between breakdowns,MTBF,[DRAFT]_Process-SOP/36 - Asset-to-Reliability.md
+MTTR,mttr,Defined term,new_core,,,Mean Time To Repair — average time to restore a failed asset,MTTR,[DRAFT]_Process-SOP/36 - Asset-to-Reliability.md
+Availability,availability,Defined term,new_core,,,"Uptime ÷ (Uptime + Downtime), expressed as a percentage",,[DRAFT]_Process-SOP/36 - Asset-to-Reliability.md
+Calibration,calibration,Defined term,existing,Calibration,canonical,Verification/adjustment of an instrument to a known standard,,[DRAFT]_Process-SOP/36 - Asset-to-Reliability.md
+Breakdown,breakdown,Defined term,new_core,,,Unplanned failure that stops an asset performing its function,,[DRAFT]_Process-SOP/37 - Breakdown-to-Recovery.md
+Work Order,workorder,Defined term,new_core,,,The ERP record authorizing and tracking a repair job,,[DRAFT]_Process-SOP/37 - Breakdown-to-Recovery.md
+Downtime,downtime,Defined term,new_core,,,Elapsed time from breakdown report to restoration to service,,[DRAFT]_Process-SOP/37 - Breakdown-to-Recovery.md
+Spares Requisition,sparesrequisition,Defined term,new_core,,,Request for replacement parts via store/item-request,,[DRAFT]_Process-SOP/37 - Breakdown-to-Recovery.md
+Restoration,restoration,Defined term,new_core,,,Confirming the asset is safe and functional before return to production,,[DRAFT]_Process-SOP/37 - Breakdown-to-Recovery.md
+Loss,loss,Defined term,new_core,,,"Any deviation from standard that consumes resource without adding value (yield, time, energy, material)",,[DRAFT]_Process-SOP/38 - Loss-to-Elimination - Idea-to-Improvement.md
+Kaizen,kaizen,Defined term,new_core,,,"Small, continuous, employee-driven improvement",,[DRAFT]_Process-SOP/38 - Loss-to-Elimination - Idea-to-Improvement.md
+Idea,idea,Defined term,new_core,,,"A submitted improvement proposal, logged and evaluated",,[DRAFT]_Process-SOP/38 - Loss-to-Elimination - Idea-to-Improvement.md
+Pareto,pareto,Defined term,new_core,,,80/20 prioritization of losses by magnitude/frequency,,[DRAFT]_Process-SOP/38 - Loss-to-Elimination - Idea-to-Improvement.md
+OPEX,opex,Defined term,new_core,,,Operational Excellence,OPEX,[DRAFT]_Process-SOP/38 - Loss-to-Elimination - Idea-to-Improvement.md
+Sustainment,sustainment,Defined term,new_core,,,Locking a proven improvement into standard work / control,,[DRAFT]_Process-SOP/38 - Loss-to-Elimination - Idea-to-Improvement.md
+Research Request,researchrequest,Defined term,new_core,,,"A formal ask for a study or data, logged and prioritized",,[DRAFT]_Process-SOP/39 - Insights-to-Action.md
+Recommendation,recommendation,Defined term,new_core,,,"A proposed action derived from an insight, assigned to an owner",,[DRAFT]_Process-SOP/39 - Insights-to-Action.md
+Fieldwork,fieldwork,Defined term,new_core,,,"Primary data collection (interviews, surveys, observation)",,[DRAFT]_Process-SOP/39 - Insights-to-Action.md
+Market Intelligence,marketintelligence,Defined term,new_core,,,Ongoing monitoring of market/competitor signals,,[DRAFT]_Process-SOP/39 - Insights-to-Action.md
+Policy,policy,Defined term,existing,Policy,canonical,Level 3 statement of intent and principles.,,[DRAFT]_Process-SOP/DOCX/Global-SOP-Writing-Standard.md
+Standard,standard,Defined term,existing,Standard,canonical,Level 4 mandatory requirements.,,[DRAFT]_Process-SOP/DOCX/Global-SOP-Writing-Standard.md
+Work Instruction (WI),workinstruction,Defined term,new_core,,,Level 6 step-level task guidance.,WI,[DRAFT]_Process-SOP/DOCX/Global-SOP-Writing-Standard.md
+GCI,gci,Defined term,new_core,,,Governance & Control Instrument (the ARL controlled-document family).,GCI,[DRAFT]_Process-SOP/DOCX/Global-SOP-Writing-Standard.md
+CTO,cto,Defined term,new_core,,,"**Finding:** ""CTO"" is defined as ""Chief Treasury Officer"", an abbreviation that collides with the common ""Chief Technology Officer"". Additionally, ""ManCom"" is used in the RACI (""Informed"" column) but is not defined in Section 3.",CTO,[DRAFT]_Process-SOP/PRC-Reviews/13 - Source-to-Settle (Financing).md
+BYOD,byod,Acronym,new_core,,,Bring Your Own Device,BYOD,
+PMS,pms,Acronym,existing,Performance Management (PMS),canonical,Planned Maintenance System,PMS,
+CMO,cmo,Acronym,new_core,,,Chief Marketing Officer,CMO,
+CEO,ceo,Acronym,new_core,,,Chief Executive Officer,CEO,
+STR,str,Acronym,new_core,,,Suspicious Transaction Report,STR,
+NDA,nda,Acronym,new_core,,,Non-Disclosure Agreements,NDA,
+MSR,msr,Acronym,new_core,,,Material Shortage Report,MSR,
+SRQ,srq,Acronym,new_core,,,Standard Replenishment Quantity,SRQ,
+MSL,msl,Acronym,new_core,,,Minimum Stock Level,MSL,
+RTL,rtl,Acronym,new_core,,,Reorder Trigger Level,RTL,
+ARL,arl,Acronym,new_core,,,Akij Resource,ARL,
+PPE,ppe,Acronym,new_core,,,Personal Protective Equipment,PPE,
+GRC,grc,Acronym,new_core,,,Document Author Governance Risk and Compliance,GRC,
+IGS,igs,Acronym,new_core,,,Information Governance Standard,IGS,
+FG,fg,Acronym,new_core,,,Finished Goods,FG,
+LPO,lpo,Acronym,new_core,,,Purchase Order,LPO,
+ABSL,absl,Acronym,new_core,,,Quality Control,ABSL,
+RFQ,rfq,Acronym,new_core,,,Request for Quotation,RFQ,
+TIN,tin,Acronym,new_core,,,Tax Identification Number,TIN,
+SRN,srn,Acronym,new_core,,,ACC-FRM-001 Service Receive Note,SRN,
+M&F,m&f,Acronym,new_core,,,Managing Director,M&F,
+CS,cs,Acronym,new_core,,,Comparative Statement,CS,
+BOD,bod,Acronym,new_core,,,Board of Directors,BOD,
+CL,cl,Acronym,new_core,,,Casual Leave,CL,
+MTO,mto,Acronym,new_core,,,Management Trainee Trainee Officer,MTO,
+PL,pl,Acronym,new_core,,,Privilege Leave,PL,
+LFA,lfa,Acronym,new_core,,,Leave Fare Assistance,LFA,
+E/L,e/l,Acronym,new_core,,,Apply for Earned Leave,E/L,
+CHRO,chro,Acronym,new_core,,,Chief Human Resources Officer,CHRO,
+HRD,hrd,Acronym,new_core,,,Human Resources Department,HRD,
+ERF,erf,Acronym,new_core,,,Specified Format Employee Requisition Form,ERF,
+LDP,ldp,Acronym,new_core,,,Leadership Development Program,LDP,
+IRC,irc,Acronym,new_core,,,Import Registration Certificate,IRC,
+MRR,mrr,Acronym,new_core,,,Material Receiving Report,MRR,
+SD,sd,Acronym,new_core,,,Sales Delivery,SD,
+OSHA,osha,Acronym,new_core,,,Occupational Safety and Health Administration,OSHA,
+HR,hr,Acronym,new_core,,,Human Resources,HR,
+EAP,eap,Acronym,new_core,,,Employee Assistance Program,EAP,
+SSOT,ssot,Acronym,new_core,,,Single Source of Truth,SSOT,
+BRTA,brta,Acronym,new_core,,,Statutory Road Transport Act Bangladesh Road Transport Authority,BRTA,
+DC,dc,Acronym,new_core,,,Delivery Challan,DC,
+COO,coo,Acronym,new_core,,,Chief Operating Officer,COO,Role register
+DCR,dcr,Acronym,new_core,,,Document Change Request,DCR,
+ISO,iso,Acronym,new_core,,,International Organization for Standardization,ISO,
+ISMS,isms,Acronym,new_core,,,ISO IEC Information Security Management System,ISMS,
+GDPR,gdpr,Acronym,new_core,,,General Data Protection Regulation,GDPR,
+CISO,ciso,Acronym,new_core,,,Chief Information Security Officer,CISO,
+PR/INDENT,pr/indent,Acronym,new_core,,,MATERIALS REQUIREMENTS,PR/INDENT,
+MPR,mpr,Acronym,new_core,,,Material Purchase Requisition,MPR,
+QA,qa,Acronym,new_core,,,Quality Assurance,QA,
+JIT,jit,Acronym,new_core,,,Just In Time,JIT,
+EOQ,eoq,Acronym,new_core,,,Economic Order Quantity,EOQ,
+MOQ,moq,Acronym,new_core,,,Minimum Order Quantity,MOQ,
+SFG,sfg,Acronym,new_core,,,Semi-Finished Goods,SFG,
+COC,coc,Acronym,new_core,,,Code of Conduct,COC,
+BSTI,bsti,Acronym,new_core,,,Bangladesh Standards and Testing Institution,BSTI,
+PPC,ppc,Acronym,new_core,,,Policy Draft Material Planning Central Production Planning Control,PPC,
+BOQ,boq,Acronym,new_core,,,Cost Breakdown and Bill of Quantity,BOQ,
+SCM,scm,Acronym,new_core,,,Supply Chain Management,SCM,
+NCR,ncr,Acronym,new_core,,,Non-Conformance Report,NCR,
+RTV,rtv,Acronym,new_core,,,Stock Return to Vendor,RTV,
+AP,ap,Acronym,new_core,,,Accounts Payable,AP,
+HOD,hod,Acronym,existing,Head of Department (HOD),canonical,Complied by Checked by,HOD,
+L/C,l/c,Acronym,new_core,,,Letter of Credit,L/C,
+SG,sg,Acronym,new_core,,,Specific Gravity,SG,
+B/L,b/l,Acronym,new_core,,,Bill of Lading,B/L,
+OTIF,otif,Acronym,new_core,,,On-Time In-Full,OTIF,
+IBP,ibp,Acronym,new_core,,,Integrated Business Planning,IBP,
+MSA,msa,Acronym,new_core,,,Product Master Schedule Attainment,MSA,
+CN,cn,Acronym,new_core,,,Consignment Note,CN,
+EMD,emd,Acronym,new_core,,,Earnest Money Deposit,EMD,
+PAT,pat,Acronym,existing,EAT / PAT / Net Income,alias/legacy/synonym,Profit After Tax,PAT,
+ACCL,accl,Acronym,existing,Akij Cement Company Ltd. / ACCL,alias/legacy/synonym,Akij Cement Company Ltd,ACCL,
+PDM,pdm,Acronym,new_core,,,Procurement Decision Matrix,PDM,
+WBS,wbs,Acronym,new_core,,,Work Breakdown Structure,WBS,
+MSDS,msds,Acronym,new_core,,,Material Safety Data Sheet,MSDS,
+RCC,rcc,Acronym,new_core,,,Revenue and Credit Control,RCC,
+D10,d10,Acronym,new_core,,,Group CFO,D10,
+IR,ir,Acronym,new_core,,,Insulation Resistance,IR,
+GMP,gmp,Acronym,new_core,,,Good Manufacturing Practices,GMP,
+TDS/VDS,tds/vds,Acronym,new_core,,,Withholding Tax,TDS/VDS,
+AIT,ait,Acronym,new_core,,,Advance Income Tax,AIT,
+COGS,cogs,Acronym,new_core,,,Cost of Goods Sold,COGS,
+BL,bl,Acronym,new_core,,,Bill of Lading,BL,
+FSMS,fsms,Acronym,new_core,,,Food Safety Management System,FSMS,
+PTW,ptw,Acronym,new_core,,,Permit to Work,PTW,
+LOTO,loto,Acronym,new_core,,,Lockout Tagout,LOTO,
+SDS,sds,Acronym,new_core,,,Safety Data Sheets,SDS,
+QHSE,qhse,Acronym,new_core,,,Quality Health Safety and Environmental,QHSE,
+OH&SMS,oh&sms,Acronym,new_core,,,ISO QMS ISO,OH&SMS,
+MFD,mfd,Acronym,new_core,,,Manufacturing Date,MFD,
+ERT,ert,Acronym,new_core,,,Emergency Response Team,ERT,
+CUM,cum,Acronym,new_core,,,Days of Stock Closing Stock,CUM,
+IMS,ims,Acronym,new_core,,,ABSL Integrated Management System,IMS,
+MLD,mld,Acronym,new_core,,,IMS Master List of Documents,MLD,
+HMA,hma,Acronym,new_core,,,Hot Mix Asphalt,HMA,
+HSE,hse,Acronym,new_core,,,Health Safety Environment,HSE,
+LAA,laa,Acronym,new_core,,,Los Angeles Abrasion,LAA,
+ACV,acv,Acronym,new_core,,,Aggregate Crushing Value,ACV,
+ILO,ilo,Acronym,new_core,,,International Labour Organization,ILO,
+AC,ac,Acronym,new_core,,,Digital Multimeter,AC,
+AC/DC,ac/dc,Acronym,new_core,,,Digital Multimeter,AC/DC,
+DC/AC,dc/ac,Acronym,new_core,,,Clamp Meter,DC/AC,
+SMP,smp,Acronym,new_core,,,Standard Maintenance Procedure,SMP,
+CR,cr,Acronym,new_core,,,Change Request,CR,
+HRML,hrml,Acronym,new_core,,,Hashem Rice Mills Ltd,HRML,
+MGCZ,mgcz,Acronym,new_core,,,Paddy Separator,MGCZ,
+DRGA,drga,Acronym,new_core,,,Thickness Grader,DRGA,
+DRGA/2D,drga/2d,Acronym,new_core,,,Thickness Grader,DRGA/2D,
+DRPG,drpg,Acronym,new_core,,,Polisher Silky,DRPG,
+DRPG/DRPN,drpg/drpn,Acronym,new_core,,,Polisher Silky,DRPG/DRPN,
+UN,un,Acronym,new_core,,,Length Grader,UN,
+SW,sw,Acronym,new_core,,,Standard Work Instructions,SW,
+SWI,swi,Acronym,new_core,,,Standard Work Instructions,SWI,
+MS,ms,Acronym,new_core,,,Management System,MS,
+CCM,ccm,Acronym,new_core,,,Continuous Casting Machine,CCM,
+SMS/CCM,sms/ccm,Acronym,new_core,,,Shift In-Charge,SMS/CCM,
+AIL,ail,Acronym,new_core,,,Akij Ispat Limited,AIL,
+TPM,tpm,Acronym,new_core,,,Total Productive Maintenance,TPM,
+CSR,csr,Acronym,new_core,,,Corporate Social Responsibility,CSR,
+CHA,cha,Acronym,new_core,,,Custom House Agent,CHA,
+FEFO,fefo,Acronym,new_core,,,First Expiry First Out,FEFO,
+IOT,iot,Acronym,new_core,,,Internal Outlet Transfer,IOT,
+VM,vm,Acronym,new_core,,,VISUAL MERCHANDISING,VM,
+ASL,asl,Acronym,new_core,,,Approved Supplier List,ASL,
+OHSMS,ohsms,Acronym,new_core,,,Occupational Health and Safety Management System,OHSMS,
+MFI,mfi,Acronym,new_core,,,Melt Flow Index,MFI,
+FM,fm,Acronym,new_core,,,Sieve Analysis,FM,
+CSIR,csir,Acronym,new_core,,,Concrete Shortage Investigation Report,CSIR,
+CCSFR,ccsfr,Acronym,new_core,,,Concrete Compressive Strength Failure Report,CCSFR,
+CCEO,cceo,Acronym,new_core,,,Cluster Chief Executive Officer,CCEO,
+CSIF,csif,Acronym,new_core,,,Concrete Shortage Investigation Form,CSIF,
+CSFIF,csfif,Acronym,new_core,,,Compressive Strength Failure Investigation Form,CSFIF,
+ASLL,asll,Acronym,new_core,,,Akij Shipping Line Ltd,ASLL,
+PDA,pda,Acronym,new_core,,,Port Disbursement Accounts,PDA,
+CP,cp,Acronym,new_core,,,Charter Party,CP,
+PSC,psc,Acronym,new_core,,,Port State Control,PSC,
+ISM,ism,Acronym,new_core,,,International Safety Management,ISM,
+ISPS,isps,Acronym,new_core,,,International Ship and Port Facility Security,ISPS,
+ABS,abs,Acronym,new_core,,,American Bureau of Shipping,ABS,
+IMO,imo,Acronym,new_core,,,International Maritime Organization,IMO,
+SOF,sof,Acronym,new_core,,,Collect Statement of Facts,SOF,
+RFP,rfp,Acronym,new_core,,,Request for Proposal,RFP,
+HC&A,hc&,Acronym,new_core,,,Human Capital Administration,HC&A,
+QBR,qbr,Acronym,new_core,,,Quarterly Business Review,QBR,
+OTD,otd,Acronym,new_core,,,On-Time Delivery Rate,OTD,
+HSCM,hscm,Acronym,new_core,,,Head of Supply Chain,HSCM,
+HIS,his,Acronym,new_core,,,Hospital Information System,HIS,
+NTL,ntl,Acronym,new_core,,,Nobayon Traders Limited,NTL,
+BCP,bcp,Acronym,new_core,,,Business Continuity Plan,BCP,
+CAO,cao,Acronym,new_core,,,Chief Administrative Officer,CAO,
+CSO,cso,Acronym,new_core,,,Chief Sales Officer,CSO,
+PMI,pmi,Acronym,new_core,,,Project Management Institute,PMI,
+CCPA,ccpa,Acronym,new_core,,,California Consumer Privacy Act,CCPA,
+HIPAA,hipaa,Acronym,new_core,,,Health Insurance Portability and Accountability Act,HIPAA,
+BTRC,btrc,Acronym,new_core,,,Bangladesh Telecommunication Regulatory Commission,BTRC,
+DTB,dtb,Acronym,new_core,,,Defect Triage Board,DTB,
+FLSA,flsa,Acronym,new_core,,,U S Fair Labor Standards Act,FLSA,
+IV&V,iv&v,Acronym,new_core,,,Independent Verification Validation,IV&V,
+SDR,sdr,Acronym,new_core,,,Responsibility Sales Development Representative,SDR,
+SRS,srs,Acronym,new_core,,,Software Requirements Specification,SRS,
+CCB,ccb,Acronym,new_core,,,Configuration Control Board,CCB,
+WS6,ws6,Acronym,new_core,,,Code of Ethics Conduct,WS6,
+ICT,ict,Acronym,new_core,,,Information Communication Technology,ICT,
+BFRS/IFRS,bfrs/ifrs,Acronym,new_core,,,Bangladesh Financial Reporting Standards,BFRS/IFRS,
+MRR/SRR,mrr/srr,Acronym,new_core,,,Internal SOP Receipt of Goods,MRR/SRR,
+OFI,ofi,Acronym,new_core,,,Classification PASS,OFI,
+L5/SOP,l5/sop,Acronym,existing,SOP,alias/legacy/synonym,Category C1 Level,L5/SOP,
+COE-HR,coehr,Role,new_core,,,,,Role register
+HR Business Partner,hrbusinesspartner,Role,new_core,,,,,Role register
+Cluster HR Lead,clusterhrlead,Role,new_core,,,,,Role register
+HRSS,hrss,Role,new_core,,,,,Role register
+Functional Manager,functionalmanager,Role,new_core,,,,,Role register
+Functional Officer,functionalofficer,Role,new_core,,,,,Role register
+Business Head,businesshead,Role,existing,Business Head / HOD / Department Head / Functional Head / Line Manager,alias/legacy/synonym,,,Role register
+Welfare Officer,welfareofficer,Role,new_core,,,,,Role register
+Sustainability Lead,sustainabilitylead,Role,new_core,,,,,Role register
+Facility Manager,facilitymanager,Role,new_core,,,,,Role register
+Security Lead,securitylead,Role,new_core,,,,,Role register
+Company Secretary,companysecretary,Role,new_core,,,,,Role register
+IT Support,itsupport,Role,new_core,,,,,Role register
+IT Lead,itlead,Role,new_core,,,,,Role register
+IT Head,ithead,Role,new_core,,,,,Role register
+Internal Audit Manager,internalauditmanager,Role,new_core,,,,,Role register
+Business Analyst,businessanalyst,Role,new_core,,,,,Role register
+Project Manager,projectmanager,Role,new_core,,,,,Role register
+Chief Financial Officer,chieffinancialofficer,Role,new_core,,,,,Role register
+Finance Manager,financemanager,Role,new_core,,,,,Role register
+Finance Controller,financecontroller,Role,new_core,,,,,Role register
+Finance Associate,financeassociate,Role,new_core,,,,,Role register
+Finance Officer,financeofficer,Role,new_core,,,,,Role register
+Cash Officer,cashofficer,Role,new_core,,,,,Role register
+Operations Head,operationshead,Role,new_core,,,,,Role register
+Head of Tax,headtax,Role,new_core,,,,,Role register
+Treasury Manager,treasurymanager,Role,new_core,,,,,Role register
+Tax Manager,taxmanager,Role,new_core,,,,,Role register
+VAT Manager,vatmanager,Role,new_core,,,,,Role register
+Head of Procurement,headprocurement,Role,new_core,,,,,Role register
+IT Manager,itmanager,Role,new_core,,,,,Role register
+VAT Officer,vatofficer,Role,new_core,,,,,Role register
+Tax Officer,taxofficer,Role,new_core,,,,,Role register
+Production Manager,productionmanager,Role,new_core,,,,,Role register
+Head of Revenue,headrevenue,Role,new_core,,,,,Role register
+Managing Director,managingdirector,Role,new_core,,,,,Role register
+Treasury Officer,treasuryofficer,Role,new_core,,,,,Role register
+Sales Head,saleshead,Role,new_core,,,,,Role register
+National Sales Manager,nationalsalesmanager,Role,new_core,,,,,Role register
+Divisional Sales Manager,divisionalsalesmanager,Role,new_core,,,,,Role register
+Regional Sales Manager,regionalsalesmanager,Role,existing,Regional Sales Manager,alias/legacy/synonym,,,Role register
+Area Sales Manager,areasalesmanager,Role,existing,Area Sales Manager,alias/legacy/synonym,,,Role register
+Sales Manager,salesmanager,Role,new_core,,,,,Role register
+Branch Manager,branchmanager,Role,new_core,,,,,Role register
+Brand Manager,brandmanager,Role,new_core,,,,,Role register
+Product Manager,productmanager,Role,new_core,,,,,Role register
+Marketing Lead,marketinglead,Role,new_core,,,,,Role register
+Marketing Associate,marketingassociate,Role,new_core,,,,,Role register
+Content Specialist,contentspecialist,Role,new_core,,,,,Role register
+Market Developer,marketdeveloper,Role,new_core,,,,,Role register
+Sales Officer,salesofficer,Role,new_core,,,,,Role register
+Territory Sales Officer,territorysalesofficer,Role,existing,Territory Sales Officer,alias/legacy/synonym,,,Role register
+Territory Sales Lead,territorysaleslead,Role,new_core,,,,,Role register
+Territory Sales Manager,territorysalesmanager,Role,new_core,,,,,Role register
+Distribution Officer,distributionofficer,Role,new_core,,,,,Role register
+Procurement Manager,procurementmanager,Role,new_core,,,,,Role register
+Plant Head,planthead,Role,new_core,,,,,Role register
+Inventory Lead,inventorylead,Role,new_core,,,,,Role register
+Distribution Lead,distributionlead,Role,new_core,,,,,Role register
+Distribution Supervisor,distributionsupervisor,Role,new_core,,,,,Role register
+Delivery Operator,deliveryoperator,Role,new_core,,,,,Role register
+Procurement Officer,procurementofficer,Role,new_core,,,,,Role register
+Inventory Controller,inventorycontroller,Role,new_core,,,,,Role register
+Store Incharge,storeincharge,Role,new_core,,,,,Role register
+Inventory Supervisor,inventorysupervisor,Role,new_core,,,,,Role register
+Inventory Officer,inventoryofficer,Role,new_core,,,,,Role register
+Inventory Operator,inventoryoperator,Role,new_core,,,,,Role register
+Store Keeper,storekeeper,Role,new_core,,,,,Role register
+Production Lead,productionlead,Role,new_core,,,,,Role register
+Production Supervisor,productionsupervisor,Role,new_core,,,,,Role register
+Foreman,foreman,Role,new_core,,,,,Role register
+Production Engineer,productionengineer,Role,new_core,,,,,Role register
+Machine Operator,machineoperator,Role,new_core,,,,,Role register
+Production Helper,productionhelper,Role,new_core,,,,,Role register
+R&D Lead,r&dlead,Role,new_core,,,,,Role register
+Quality Supervisor,qualitysupervisor,Role,new_core,,,,,Role register
+Quality Technician,qualitytechnician,Role,new_core,,,,,Role register
+Service Officer,serviceofficer,Role,new_core,,,,,Role register
+R&D Engineer,r&dengineer,Role,new_core,,,,,Role register
+Automation engineer,automationengineer,Role,new_core,,,,,Role register
+Maintenance Engineer,maintenanceengineer,Role,new_core,,,,,Role register
+Technician,technician,Role,new_core,,,,,Role register
+Maintenance Lead,maintenancelead,Role,new_core,,,,,Role register
+OPEX Lead,opexlead,Role,new_core,,,,,Role register
+Industrial Engineer,industrialengineer,Role,new_core,,,,,Role register
+Data Lead,datalead,Role,new_core,,,,,Role register
+Research & Insights Lead,research&insightslead,Role,new_core,,,,,Role register
+Research Lead,researchlead,Role,new_core,,,,,Role register
+Research Analyst,researchanalyst,Role,new_core,,,,,Role register
+Intelligence Lead,intelligencelead,Role,new_core,,,,,Role register
+Intelligence Analyst,intelligenceanalyst,Role,new_core,,,,,Role register
+BI Lead,bilead,Role,new_core,,,,,Role register
+BI Analyst,bianalyst,Role,new_core,,,,,Role register
+EHS Lead,ehslead,Role,new_core,,,,,Role register
+Legal Affairs & Acquisition,legalaffairs&acquisition,Role,new_core,,,,,Role register
+Internal Audit Lead,internalauditlead,Role,new_core,,,,,Role register
+Internal Audit Associate,internalauditassociate,Role,new_core,,,,,Role register
+Chief Operating Officer,chiefoperatingofficer,Role,new_core,,,,,Role register
+Chief Executive Officer,chiefexecutiveofficer,Role,new_core,,,,,Role register
+Category Sales Head,categorysaleshead,Role,new_core,,,,,Role register
+Sales Executive,salesexecutive,Role,new_core,,,,,Role register
+Doctor of Veterinary Medicine,doctorveterinarymedicine,Role,new_core,,,,,Role register
+Quality Control & Assurance Lead,qualitycontrol&assurancelead,Role,new_core,,,,,Role register
+Steel Melting Shop Lead,steelmeltingshoplead,Role,new_core,,,,,Role register
+Steel Melting Shop Engineer,steelmeltingshopengineer,Role,new_core,,,,,Role register
+Steel Melting Shop Shift incharge,steelmeltingshopshiftincharge,Role,new_core,,,,,Role register
+LabTechnician,labtechnician,Role,new_core,,,,,Role register
+Management Trainee,managementtrainee,Role,new_core,,,,,Role register
+IT & MIS Head,it&mishead,Role,new_core,,,,,Role register
+Business Solution Architect,businesssolutionarchitect,Role,new_core,,,,,Role register
+Functional Consultant – Finance & HR,functionalconsultantfinance&hr,Role,new_core,,,,,Role register
+Functional Consultant – Supply Chain & Sales,functionalconsultantsupplychain&sales,Role,new_core,,,,,Role register
+Technical Writer,technicalwriter,Role,new_core,,,,,Role register
+Technical Architect,technicalarchitect,Role,new_core,,,,,Role register
+Backend & Database Developer,backend&databasedeveloper,Role,new_core,,,,,Role register
+Integration & API Developer,integration&apideveloper,Role,new_core,,,,,Role register
+Full-stack Developer,fullstackdeveloper,Role,new_core,,,,,Role register
+Mobile Application Developer,mobileapplicationdeveloper,Role,new_core,,,,,Role register
+Software Developer,softwaredeveloper,Role,new_core,,,,,Role register
+Report Developer,reportdeveloper,Role,new_core,,,,,Role register
+Application Service Owner,applicationserviceowner,Role,new_core,,,,,Role register
+Application Support Specialist (L3),applicationsupportspecialist,Role,new_core,,,,,Role register
+Implementation Consultant,implementationconsultant,Role,new_core,,,,,Role register
+Release & Change Coordinator,release&changecoordinator,Role,new_core,,,,,Role register
+Application Support Engineer (L2),applicationsupportengineer,Role,new_core,,,,,Role register
+QA Engineer,qaengineer,Role,new_core,,,,,Role register
+Application Support Analyst (L1),applicationsupportanalyst,Role,new_core,,,,,Role register
+Data Migration Specialist,datamigrationspecialist,Role,new_core,,,,,Role register
+Test Analyst,testanalyst,Role,new_core,,,,,Role register
+Analytics & Reporting Architect,analytics&reportingarchitect,Role,new_core,,,,,Role register
+KPI & Performance Reporting Analyst,kpi&performancereportinganalyst,Role,new_core,,,,,Role register
+Data Engineer,dataengineer,Role,new_core,,,,,Role register
+BI Developer,bideveloper,Role,new_core,,,,,Role register
+Business Performance Analyst,businessperformanceanalyst,Role,new_core,,,,,Role register
+Data Quality Analyst,dataqualityanalyst,Role,new_core,,,,,Role register
+Master Data Analyst,masterdataanalyst,Role,new_core,,,,,Role register
+Data Analyst,dataanalyst,Role,new_core,,,,,Role register
+Infrastructure & Security Architect,infrastructure&securityarchitect,Role,new_core,,,,,Role register
+Network & Data Center Engineer,network&datacenterengineer,Role,new_core,,,,,Role register
+Information Security Specialist,informationsecurityspecialist,Role,new_core,,,,,Role register
+System Administrator,systemadministrator,Role,new_core,,,,,Role register
+Network Engineer,networkengineer,Role,new_core,,,,,Role register
+Database Administrator,databaseadministrator,Role,new_core,,,,,Role register
+IT Support Engineer,itsupportengineer,Role,new_core,,,,,Role register
+Security Analyst,securityanalyst,Role,new_core,,,,,Role register
+IT Asset & License Analyst,itasset&licenseanalyst,Role,new_core,,,,,Role register
+AI Solution Architect,aisolutionarchitect,Role,new_core,,,,,Role register
+AI & Automation Engineer,ai&automationengineer,Role,new_core,,,,,Role register
+Chief Business Development Officer (CBDO),chiefbusinessdevelopmentofficer,Role,new_core,,,,,Role register
+Strategic Planning Lead,strategicplanninglead,Role,new_core,,,,,Role register
+Cluster Head of Marketing (Cluster HoM),clusterheadmarketing,Role,new_core,,,,,Role register
+Brand Executive,brandexecutive,Role,new_core,,,,,Role register
+Cluster Head of Creative Management (Cluster HoCM),clusterheadcreativemanagement,Role,new_core,,,,,Role register
+Creative Designer,creativedesigner,Role,new_core,,,,,Role register
+Copywriter,copywriter,Role,new_core,,,,,Role register
+Digital Marketing Lead,digitalmarketinglead,Role,new_core,,,,,Role register
+Digital Marketing Executive,digitalmarketingexecutive,Role,new_core,,,,,Role register
+Activation Lead,activationlead,Role,new_core,,,,,Role register
+Activation Executive,activationexecutive,Role,new_core,,,,,Role register
+Customer Experience Lead,customerexperiencelead,Role,new_core,,,,,Role register
+Customer Experience Executive,customerexperienceexecutive,Role,new_core,,,,,Role register
+Media & PR Lead,media&prlead,Role,new_core,,,,,Role register
+Media & PR Executive,media&prexecutive,Role,new_core,,,,,Role register
+Partnership Lead,partnershiplead,Role,new_core,,,,,Role register
+Partnership Executive,partnershipexecutive,Role,new_core,,,,,Role register
+Business Secretary,businesssecretary,Role,new_core,,,,,Role register
+Risk Management Lead,riskmanagementlead,Role,new_core,,,,,Role register
+Information system Risk Management,informationsystemriskmanagement,Role,new_core,,,,,Role register
+Fraud Risk Management,fraudriskmanagement,Role,new_core,,,,,Role register
+Chief Supply Chain Officer,chiefsupplychainofficer,Role,new_core,,,,,Role register
+Logistics Lead,logisticslead,Role,new_core,,,,,Role register
+Logistics Officer,logisticsofficer,Role,new_core,,,,,Role register
+Procurement Lead,procurementlead,Role,new_core,,,,,Role register
+ESG & Sustainability Lead,esg&sustainabilitylead,Role,new_core,,,,,Role register
+ESG & Sustainability Specialist,esg&sustainabilityspecialist,Role,new_core,,,,,Role register
+Environmental Management Specialist,environmentalmanagementspecialist,Role,new_core,,,,,Role register
+Social Compliance & Sustainability Officer,socialcompliance&sustainabilityofficer,Role,new_core,,,,,Role register
+ESG Reporting & Governance Specialist,esgreporting&governancespecialist,Role,new_core,,,,,Role register
+IT Compliance and Information Security Specialist,itcomplianceinformationsecurityspecialist,Role,new_core,,,,,Role register
+Factory EHS Officer,factoryehsofficer,Role,new_core,,,,,Role register
+Access-to-Audit,accessaudit,Process,new_core,,,,,Process register / SOP catalogue
+Admin Service Management,adminservicemanagement,Process,new_core,,,,,Process register / SOP catalogue
+Asset-to-Reliability,assetreliability,Process,new_core,,,,,Process register / SOP catalogue
+"Audit-to-Optimize (Defense, Savings & Growth)",auditoptimize,Process,new_core,,,,,Process register / SOP catalogue
+Breakdown-to-Recovery,breakdownrecovery,Process,new_core,,,,,Process register / SOP catalogue
+Brief-to-Campaign,briefcampaign,Process,new_core,,,,,Process register / SOP catalogue
+Cost-to-Insight,costinsight,Process,new_core,,,,,Process register / SOP catalogue
+Count-to-Provision,countprovision,Process,new_core,,,,,Process register / SOP catalogue
+Customer-to-Credit,customercredit,Process,new_core,,,,,Process register / SOP catalogue
+Dispatch-to-Delivery,dispatchdelivery,Process,new_core,,,,,Process register / SOP catalogue
+Energy-to-Efficiency,energyefficiency,Process,new_core,,,,,Process register / SOP catalogue
+Engage-to-Reputation,engagereputation,Process,new_core,,,,,Process register / SOP catalogue
+Factory-to-Financial Value,factoryfinancialvalue,Process,new_core,,,,,Process register / SOP catalogue
+Forecast-to-Deliver,forecastdeliver,Process,new_core,,,,,Process register / SOP catalogue
+Forecast-to-Fund,forecastfund,Process,new_core,,,,,Process register / SOP catalogue
+Hire to Retire,hireretire,Process,existing,Hire-to-Retire,canonical,,,Process register / SOP catalogue
+Incident-to-Prevention,incidentprevention,Process,new_core,,,,,Process register / SOP catalogue
+Indent-to-Import,indentimport,Process,new_core,,,,,Process register / SOP catalogue
+Insight-to-Strategy,insightstrategy,Process,new_core,,,,,Process register / SOP catalogue
+Insights-to-Action,insightsaction,Process,new_core,,,,,Process register / SOP catalogue
+Issue-to-Resolution,issueresolution,Process,new_core,,,,,Process register / SOP catalogue
+Lead-to-Order,leadorder,Process,new_core,,,,,Process register / SOP catalogue
+Loss-to-Elimination - Idea-to-Improvement,losseliminationideaimprovement,Process,new_core,,,,,Process register / SOP catalogue
+Loss-to-Elimination/Idea-to-Improvement,losselimination/ideaimprovement,Process,new_core,,,,,Process register / SOP catalogue
+Loss-to-Improvement,lossimprovement,Process,new_core,,,,,Process register / SOP catalogue
+Material-to-Output,materialoutput,Process,new_core,,,,,Process register / SOP catalogue
+Order-to-Cash (Fulfilment),ordercash,Process,existing,Order-to-Cash,canonical,,,Process register / SOP catalogue
+Overdue-to-Recovery,overduerecovery,Process,new_core,,,,,Process register / SOP catalogue
+Pay & Protect,pay&protect,Process,new_core,,,,,Process register / SOP catalogue
+Plan-to-Configure (Tax Setup & Governance),planconfigure,Process,new_core,,,,,Process register / SOP catalogue
+Plan-to-Control (Budgetary Control),plancontrol,Process,new_core,,,,,Process register / SOP catalogue
+Plan-to-Deploy,plandeploy,Process,new_core,,,,,Process register / SOP catalogue
+Plan-to-Perform (FP&A),planperform,Process,new_core,,,,,Process register / SOP catalogue
+Plan-to-Produce,planproduce,Process,existing,Plan-to-Produce,canonical,,,Process register / SOP catalogue
+Plan-to-Replenish,planreplenish,Process,new_core,,,,,Process register / SOP catalogue
+Procure-to-Pay,procurepay,Process,existing,Procure-to-Pay,canonical,,,Process register / SOP catalogue
+Quality-to-Release,qualityrelease,Process,new_core,,,,,Process register / SOP catalogue
+Receipt-to-Issue,receiptissue,Process,new_core,,,,,Process register / SOP catalogue
+Record-to-Report,recordreport,Process,existing,Record-to-Report,canonical,,,Process register / SOP catalogue
+Request-to-Resolve,requestresolve,Process,new_core,,,,,Process register / SOP catalogue
+Request-to-Service,requestservice,Process,new_core,,,,,Process register / SOP catalogue
+Scheme-to-Settlement,schemesettlement,Process,new_core,,,,,Process register / SOP catalogue
+Source to Hire,sourcehire,Process,new_core,,,,,Process register / SOP catalogue
+Source to Retire,sourceretire,Process,new_core,,,,,Process register / SOP catalogue
+Source-to-Contract,sourcecontract,Process,new_core,,,,,Process register / SOP catalogue
+Source-to-Settle,sourcesettle,Process,new_core,,,,,Process register / SOP catalogue
+Tax & Compliance,tax&compliance,Process,new_core,,,,,Process register / SOP catalogue
+Transact-to-File (Compliance Operations),transactfile,Process,new_core,,,,,Process register / SOP catalogue
+Human Capital,humancapital,Department / Function,new_core,,,,,Role & Process register
+People & Culture,people&culture,Department / Function,existing,People & Culture,alias/legacy/synonym,,,Role & Process register
+Administration,administration,Department / Function,new_core,,,,,Role & Process register
+Internal Audit,internalaudit,Department / Function,new_core,,,,,Role & Process register
+Information Technology (IT),informationtechnology,Department / Function,new_core,,,,,Role & Process register
+Finance,finance,Department / Function,new_core,,,,,Role & Process register
+Accounts,accounts,Department / Function,new_core,,,,,Role & Process register
+Tax & VAT,tax&vat,Department / Function,new_core,,,,,Role & Process register
+Vat & Tax,vat&tax,Department / Function,new_core,,,,,Role & Process register
+Treasury,treasury,Department / Function,new_core,,,,,Role & Process register
+Marketing,marketing,Department / Function,new_core,,,,,Role & Process register
+Sales,sales,Department / Function,new_core,,,,,Role & Process register
+Operation,operation,Department / Function,new_core,,,,,Role & Process register
+Supply Chain,supplychain,Department / Function,new_core,,,,,Role & Process register
+Logistics & Distribution,logistics&distribution,Department / Function,new_core,,,,,Role & Process register
+Logistic,logistic,Department / Function,new_core,,,,,Role & Process register
+Procurement,procurement,Department / Function,new_core,,,,,Role & Process register
+Inventory,inventory,Department / Function,new_core,,,,,Role & Process register
+Admin & Legal,admin&legal,Department / Function,new_core,,,,,Role & Process register
+Sustainability,sustainability,Department / Function,new_core,,,,,Role & Process register
+Production,production,Department / Function,new_core,,,,,Role & Process register
+Quality,quality,Department / Function,new_core,,,,,Role & Process register
+R&D,r&d,Department / Function,new_core,,,,,Role & Process register
+Maintenance,maintenance,Department / Function,new_core,,,,,Role & Process register
+Operational Excellence,operationalexcellence,Department / Function,new_core,,,,,Role & Process register
+Research & Insights,research&insights,Department / Function,new_core,,,,,Role & Process register
+Akij Cement Company Ltd,akijcementcompanyltd,SBU / Legal entity,existing,Akij Cement Company Ltd. / ACCL,alias/legacy/synonym,,,SBU_List_Akij_Resource.xlsx
+Akij Poly Fibre Industries Ltd.,akijpolyfibreindustriesltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Shipping Line Ltd.,akijshippinglineltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Ocean Line Ltd.,akijoceanlineltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Maritime Ltd.,akijmaritimeltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Magnum Steel Industries Ltd,magnumsteelindustriesltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Shipping Line Pte Ltd,akijshippinglinepteltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+MS The Successors,mssuccessors,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Kafil & Razzak Agro Ltd.,kafil&razzakagroltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Hashem Rice Mills Ltd,hashemricemillsltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij InfoTech Ltd.,akijinfotechltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Resources Ltd.,akijresourcesltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Blue Pill Ltd,bluepillltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Essentials Ltd.,akijessentialsltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+iBOS Limited,iboslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Sea Line Limited,akijsealinelimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Building Solutions Ltd.,akijbuildingsolutionsltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Bongo Traders Ltd.,bongotradersltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Daily Trading Company Ltd.,dailytradingcompanyltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Direct Trading Company Ltd.,directtradingcompanyltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Eurasia Trading Company Ltd.,eurasiatradingcompanyltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Asia One Trading Company Ltd.,asiaonetradingcompanyltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Logistics Ltd.,akijlogisticsltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+ARL Traders Limited,arltraderslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+ARL Trading International Ltd.,arltradinginternationalltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Batayon Traders Limited,batayontraderslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Exotica Traders Limited,exoticatraderslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Optima Traders Limited,optimatraderslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Resource Traders Limited,resourcetraderslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Nobayon Traders Limited,nobayontraderslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Lineasia Trading Company Ltd.,lineasiatradingcompanyltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Affinity Traders Limited,affinitytraderslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Boishabi Traders Limited,boishabitraderslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Ready Mix Concrete Ltd.,akijreadymixconcreteltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Magnum Cement Company Limited,magnumcementcompanylimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Commodity Trading Ltd.,akijcommoditytradingltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Dal Mills Limited,akijdalmillslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Edible Oils Limited,akijedibleoilslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Refined Sugar Mills Limited,akijrefinedsugarmillslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Rice Mills Limited,akijricemillslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Ispat Ltd.,akijispatltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Agro Feed Ltd.,akijagrofeedltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij BPO Ltd.,akijbpoltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Broadcast Media Ltd.,akijbroadcastmedialtd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Automobile Industries Ltd.,akijautomobileindustriesltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Light Engineering Ltd.,akijlightengineeringltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij EduTech Ltd.,akijedutechltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Telecom Ltd,akijtelecomltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Lifecare Ltd,akijlifecareltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Landmark Ltd,akijlandmarkltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Air Service Ltd.,akijairserviceltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Aqkrih International Ltd.,aqkrihinternationalltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Consulting Ltd.,akijconsultingltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Electrofab Ltd.,akijelectrofabltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Engineering Ltd.,akijengineeringltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Next Aviation Ltd.,nextaviationltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Breeders Ltd.,akijbreedersltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+AKIJ e-Commerce Limited,akijecommercelimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Consumer Electronics Limited,akijconsumerelectronicslimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Fly Akij Aviation Ltd.,flyakijaviationltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Drybulk Ltd.,akijdrybulkltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+NextJobz Limited,nextjobzlimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Carriers Ltd.,akijcarriersltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij AgriLife Ltd.,akijagrilifeltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Stationery Limited,akijstationerylimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Cropentra Ltd.,akijcropentraltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij AgroCare Ltd.,akijagrocareltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij MoveX Ltd.,akijmovexltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Health & Cosmetics Ltd.,akijhealth&cosmeticsltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Mediplex Limited,akijmediplexlimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Resource PowerLine Limited,resourcepowerlinelimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Resource WindLine Limited,resourcewindlinelimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Shipping & Trading Limited,akijshipping&tradinglimited,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Mediquip Ltd.,akijmediquipltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+SeaOrbit Shipping Ltd.,seaorbitshippingltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+SeaPrime Shipping Ltd.,seaprimeshippingltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+SeaHorizon Shipping Ltd.,seahorizonshippingltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+SeaCrest Shipping Ltd.,seacrestshippingltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+SeaCrown Shipping Ltd.,seacrownshippingltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Fisheries Ltd.,akijfisheriesltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Akij Global Trading Ltd.,akijglobaltradingltd,SBU / Legal entity,new_core,,,,,SBU_List_Akij_Resource.xlsx
+Fariq Agro Ltd,fariqagroltd,SBU / Legal entity,new_core,,,Operational SBU with no match in SBU list,,SBU_List_Akij_Resource.xlsx
+Akij Sea Line ship management and operation LLC,akijsealineshipmanagementoperationllc,SBU / Legal entity,new_core,,,Operational SBU with no match in SBU list,,SBU_List_Akij_Resource.xlsx
+Farias Agro Essence,fariasagroessence,SBU / Legal entity,new_core,,,Operational SBU with no match in SBU list,,SBU_List_Akij_Resource.xlsx
+Sheikh Fariq uddin welfare trust,sheikhfariquddinwelfaretrust,SBU / Legal entity,new_core,,,Operational SBU with no match in SBU list,,SBU_List_Akij_Resource.xlsx
+South Asia Travel & Hajj service,southasiatravel&hajjservice,SBU / Legal entity,new_core,,,Operational SBU with no match in SBU list,,SBU_List_Akij_Resource.xlsx
+Novel World Trader LLC,novelworldtraderllc,SBU / Legal entity,new_core,,,Operational SBU with no match in SBU list,,SBU_List_Akij_Resource.xlsx
+Record Keeping,recordkeeping,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+SLA Target,slatarget,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+KRA (Key Responsibility Area),kra,"Supplementary concept (bold, >=3 docs)",existing,KRA,alias/legacy/synonym,,,
+Conformity,conformity,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Enforcement,enforcement,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Retention & Disposition,retention&disposition,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Designation,designation,"Supplementary concept (bold, >=3 docs)",existing,Designation,alias/legacy/synonym,,,
+Function,function,"Supplementary concept (bold, >=3 docs)",existing,Function,canonical,,,
+Target,target,"Supplementary concept (bold, >=3 docs)",existing,Target,canonical,,,
+Control,control,"Supplementary concept (bold, >=3 docs)",existing,Control,canonical,,,
+Weight,weight,"Supplementary concept (bold, >=3 docs)",existing,Weight,alias/legacy/synonym,,,
+Compliance,compliance,"Supplementary concept (bold, >=3 docs)",existing,Compliance,canonical,,,
+Bangladesh ICT Act & Digital Security Act,bangladeshictact&digitalsecurityact,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+BIN Card/ Stock Register,bincard/stockregister,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+iBOS,ibos,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Retention,retention,"Supplementary concept (bold, >=3 docs)",existing,Retention,canonical,,,
+Cement,cement,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Fine Aggregates,fineaggregates,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Coarse Aggregate,coarseaggregate,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Credit Application Form,creditapplicationform,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Procurement Department,procurementdepartment,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Finance Department,financedepartment,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+User Departments,userdepartments,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Raw Materials,rawmaterials,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Finance Business Partner,financebusinesspartner,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Warehouse Supervisor,warehousesupervisor,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Budget Approval,budgetapproval,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Payment Amount,paymentamount,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Recognition,recognition,"Supplementary concept (bold, >=3 docs)",existing,Recognition,canonical,,,
+Customer Type,customertype,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Standard Operating Procedure (SOP),standardoperatingprocedure,"Supplementary concept (bold, >=3 docs)",existing,SOP,alias/legacy/synonym,,SOP,
+Credit Period,creditperiod,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Top Management,topmanagement,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+KPIs,kpis,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Corrective Actions,correctiveactions,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+QA Manager,qamanager,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Product Type,producttype,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Issue,issue,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Description of Changes,descriptionchanges,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Operations Manager,operationsmanager,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Food Safety Team,foodsafetyteam,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Risk Score,riskscore,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Operations Planning (Planner),operationsplanning,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Plant In-Charge / Production,plantcharge/production,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Store / Inventory,store/inventory,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+SCM / Procurement,scm/procurement,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Master / Reference Data,master/referencedata,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+BOM Master,bommaster,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+UoM Conversion Master,uomconversionmaster,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+SKU Master / Speed,skumaster/speed,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Historical Production Profile,historicalproductionprofile,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Plant Demand Split,plantdemandsplit,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Monthly (before month start),monthly,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Daily (morning),daily,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Unit,unit,"Supplementary concept (bold, >=3 docs)",existing,Unit,canonical,,,
+Target / Acceptable Range,target/acceptablerange,"Supplementary concept (bold, >=3 docs)",existing,Target,canonical,,,
+Emergency Stop,emergencystop,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Supervisor,supervisor,"Supplementary concept (bold, >=3 docs)",existing,Manager (people role) / Supervisor / Line Manager,alias/legacy/synonym,,,
+Security,security,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Temperature,temperature,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+HACCP Team Leader,haccpteamleader,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Codex Alimentarius,codexalimentarius,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Meaning,meaning,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Pre-Task Check Item,pretaskcheckitem,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Probable Cause,probablecause,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Record / Form Title,record/formtitle,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Storage Location,storagelocation,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+strength,strength,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Water,water,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Personal Protective Equipment (PPE),personalprotectiveequipment,"Supplementary concept (bold, >=3 docs)",new_review,,,,PPE,
+water absorption,waterabsorption,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+silt content,siltcontent,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Deviation Report,deviationreport,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+specific gravity,specificgravity,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Distilled Water,distilledwater,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Equipment Use,equipmentuse,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Pre Step maintenance,prestepmaintenance,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Reaction/Maintenance,reaction/maintenance,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Check Point,checkpoint,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+How to Check,howcheck,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Failure / Problem Detected,failure/problemdetected,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Immediate Action / Reaction,immediateaction/reaction,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Visual inspection & cleanliness,visualinspection&cleanliness,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Terminal tightness & earthing check,terminaltightness&earthingcheck,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Abnormal noise & vibration check,abnormalnoise&vibrationcheck,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Problem Detected,problemdetected,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Sales / Commercial,sales/commercial,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Responsible persons to implement this SOP,responsiblepersonsimplementthissop,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+coning and quartering,coningquartering,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Sample Quantity,samplequantity,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Standard Maintenance Procedure (SMP),standardmaintenanceprocedure,"Supplementary concept (bold, >=3 docs)",new_review,,,,SMP,
+Plant Head ( AEL-Flour & Dal) Miller ( AEL-Flour & Dal ),plantheadmiller,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Approved By Prepared By,approvedprepared,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Product,product,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Approved By Checked By Prepared By,approvedcheckedprepared,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Post Step of Maintenance and hanover document procedure,poststepmaintenancehanoverdocumentprocedure,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+paddy Separator,paddyseparator,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Machines Used,machinesused,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+work standards and stepwise standard work instructions,workstandardsstepwisestandardworkinstructions,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Emergency Response,emergencyresponse,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Environmental Compliance,environmentalcompliance,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Continuous Improvement,continuousimprovement,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Communication,communication,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Equipment & PPE,equipment&ppe,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Safety Precaution,safetyprecaution,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+QC Supervisor,qcsupervisor,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Custom House Agent (CHA) Operations,customhouseagentoperations,"Supplementary concept (bold, >=3 docs)",new_review,,,,CHA,
+Risk Assessment,riskassessment,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Slump,slump,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+IMS Execution Committee,imsexecutioncommittee,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+SBU Head,sbuhead,"Supplementary concept (bold, >=3 docs)",existing,SBU Head,alias/legacy/synonym,,,
+Chartering Department,charteringdepartment,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Technical assistants,technicalassistants,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Flag State,flagstate,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Training,training,"Supplementary concept (bold, >=3 docs)",existing,Training,alias/legacy/synonym,,,
+The Chief Executive Officer (CEO) is,chiefexecutiveofficeris,"Supplementary concept (bold, >=3 docs)",new_review,,,,CEO,
+Policy Administrator,policyadministrator,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+J ob Responsibilities,jobresponsibilities,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Technical Department,technicaldepartment,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Sales Team,salesteam,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Approved Vendor List (AVL),approvedvendorlist,"Supplementary concept (bold, >=3 docs)",new_review,,,,AVL,
+Discount Level,discountlevel,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Credit Days,creditdays,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+A. Agro Feed Raw Materials,agrofeedrawmaterials,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+C. Local Agricultural Products,clocalagriculturalproducts,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Senior GM / AGM (Sales),seniorgm/agm,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Operations Managers / Assistant Managers,operationsmanagers/assistantmanagers,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Operations Officers (Sr. / Asst.),operationsofficers,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+How to comply with the policy in practice,howcomplypolicypractice,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Broad responsibility areas linked to strategy,broadresponsibilityareaslinkedstrategy,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Metrics for measuring KRAs,metricsmeasuringkras,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Service commitments to internal/external parties,servicecommitmentsinternal/externalparties,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Role profile with linked responsibilities,roleprofilelinkedresponsibilities,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Implementation notes & recommended artifacts,implementationnotes&recommendedartifacts,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+KRA Name,kraname,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+SLA Parameter,slaparameter,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Penalties,penalties,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Related Process,relatedprocess,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Role Name,rolename,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Linked Processes,linkedprocesses,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Linked KRAs,linkedkras,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Linked KPIs,linkedkpis,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Linked SLAs,linkedslas,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Key Principles,keyprinciples,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Tools and Templates,toolstemplates,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Audits,audits,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Amendments,amendments,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Data Protection and Privacy,dataprotectionprivacy,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Accessibility and Ethical Standards,accessibilityethicalstandards,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Sustainability Standards,sustainabilitystandards,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+General Provisions,generalprovisions,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+OKRs,okrs,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Approval Workflow,approvalworkflow,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Release Manager,releasemanager,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+DoA approval workflow,doaapprovalworkflow,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+DoA approval,doaapproval,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+HR Operations,hroperations,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Line Manager,linemanager,"Supplementary concept (bold, >=3 docs)",existing,Manager (people role) / Supervisor / Line Manager,alias/legacy/synonym,,,
+Requestor,requestor,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+DoA Approver,doaapprover,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Group CFO,groupcfo,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Governance & Control Instrument (GCI) Standard,governance&controlinstrumentstandard,"Supplementary concept (bold, >=3 docs)",new_review,,,"Principle-based parent standard defining how every GCI is created, classified, approved, controlled, reviewed and retired.",GCI,PRC / GCIS / IGS
+not independently verified,notindependentlyverified,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+not ready for clearance,notreadyclearance,"Supplementary concept (bold, >=3 docs)",new_review,,,,,
+Governance & Control Instrument (GCI),governance&controlinstrument,Governance & document ontology,new_core,,,"A document that governs authority, conduct, decisions, processes, controls, accountability, risk, compliance, or operations.",,PRC / GCIS / IGS
+Information Governance Standard (IGS),informationgovernancestandard,Governance & document ontology,new_core,,,"Standard defining how every information object is governed across its lifecycle (categories, authority, precedence, lifecycle stages).",,PRC / GCIS / IGS
+Terms of Reference (TOR),termsreference,Governance & document ontology,new_core,,,"Instrument type defining the mandate, composition and rules of a committee/body.",,PRC / GCIS / IGS
+Governance Committee,governancecommittee,Governance & document ontology,new_core,,,Institutional owner of the GCI Standard and IGS; reviews governance instruments.,,PRC / GCIS / IGS
+Review Committee (PRC),reviewcommittee,Governance & document ontology,new_core,,,Committee that reviews Governance & Control Instruments; never approves.,,PRC / GCIS / IGS
+Competent Authority,competentauthority,Governance & document ontology,new_core,,,"Board, Group CEO, or Function Head empowered to approve a GCI per the fixed route.",,PRC / GCIS / IGS
+Document Owner,documentowner,Governance & document ontology,new_core,,,Single accountable owner of a GCI.,,PRC / GCIS / IGS
+Accountable Executive,accountableexecutive,Governance & document ontology,new_core,,,Executive accountable for a GCI.,,PRC / GCIS / IGS
+Information Object,informationobject,Governance & document ontology,new_core,,,"Anything ARL creates, receives, owns, uses, stores, transmits, processes, approves, relies on, publishes, archives or destroys in connection with its business.",,PRC / GCIS / IGS
+Information Classification,informationclassification,Governance & document ontology,new_core,,,ISO/IEC 27001-aligned security sensitivity tier assigned to every information object.,,PRC / GCIS / IGS
+Authority Hierarchy (L0-L8),authorityhierarchy,Governance & document ontology,new_core,,,Descending authority levels for governance instruments; lower-level instruments never override higher ones.,,PRC / GCIS / IGS
+Instrument Type,instrumenttype,Governance & document ontology,new_core,,,"Controlled document kind: Charter, ToR, DoA, Policy, Framework, Manual, Standard, Guideline, Methodology, SOP, Work Instruction, Form, Template, Checklist, Training Material.",,PRC / GCIS / IGS
+Charter (CHA),charter,Governance & document ontology,new_core,,,Instrument type at L2 defining the mandate of a body.,,PRC / GCIS / IGS
+Manual (MAN),manual,Governance & document ontology,new_core,,,Instrument type at L4 giving detailed operational guidance.,,PRC / GCIS / IGS
+Methodology (MTH),methodology,Governance & document ontology,new_core,,,Instrument type describing a defined method or approach.,,PRC / GCIS / IGS
+Form (FRM),form,Governance & document ontology,new_core,,,Controlled document for capturing structured information/records.,,PRC / GCIS / IGS
+Template (TMP),template,Governance & document ontology,new_core,,,Controlled document providing a standard structure to be completed.,,PRC / GCIS / IGS
+Checklist (CHK),checklist,Governance & document ontology,new_core,,,Controlled document listing verification steps/items.,,PRC / GCIS / IGS
+Training Material (TRN),trainingmaterial,Governance & document ontology,new_core,,,Controlled document used for training/awareness.,,PRC / GCIS / IGS
+Operational Subordinate,operationalsubordinate,Governance & document ontology,new_core,,,Child instrument approved by Group CEO holding operational detail for a parent standard.,,PRC / GCIS / IGS
+Supersession,supersession,Governance & document ontology,new_core,,,Rule that on approval of a revision the old version is marked obsolete and removed from operational use.,,PRC / GCIS / IGS
+Shadow Authority,shadowauthority,Governance & document ontology,new_core,,,"Circular, memo or email that creates a permanent rule or overrides a higher instrument without authorisation.",,PRC / GCIS / IGS
+Precedence Ladder,precedenceladder,Governance & document ontology,new_core,,,Rule for resolving conflicts between information categories/instruments.,,PRC / GCIS / IGS
+Provenance,provenance,Governance & document ontology,new_core,,,"Record of an information object's source, creation context, transformation history and custody chain.",,PRC / GCIS / IGS
+Lineage,lineage,Governance & document ontology,new_core,,,Forward and backward traceability of an information object to what produced it and what it produced.,,PRC / GCIS / IGS
+Public (PUB),public,Governance & document ontology,new_core,,,Information classification tier: public information.,,PRC / GCIS / IGS
+Internal (INT),internal,Governance & document ontology,new_core,,,Information classification tier: internal use only.,,PRC / GCIS / IGS
+Confidential (CON),confidential,Governance & document ontology,new_core,,,Information classification tier: confidential information.,,PRC / GCIS / IGS
+Restricted (RES),restricted,Governance & document ontology,new_core,,,Information classification tier: restricted access information.,,PRC / GCIS / IGS
+Critical (CRIT),critical,Governance & document ontology,new_core,,,Information classification tier: highest sensitivity information.,,PRC / GCIS / IGS
+Category 1 — Governance & Control Instruments,category1governance&controlinstruments,Governance & document ontology,new_core,,,"IGS information category: policies, SOPs, manuals, standards, frameworks, charters, ToRs, DoA, controlled templates and forms.",,PRC / GCIS / IGS
+"Category 2 — External Authority, Legal, Contractual & Compliance",category2externalauthoritylegalcontractual&compliance,Governance & document ontology,new_core,,,"IGS information category: licences, permits, contracts, legal notices, regulator and bank documents, litigation, tax, land, insurance, statutory certificates.",,PRC / GCIS / IGS
+Category 3 — Communication & Direction,category3communication&direction,Governance & document ontology,new_core,,,"IGS information category: circulars, memos, notices, directives, emails, official correspondence, press releases, stakeholder communications.",,PRC / GCIS / IGS
+"Category 4 — Records, Evidence, Reports & Knowledge",category4recordsevidencereports&knowledge,Governance & document ontology,new_core,,,"IGS information category: minutes, reports, audit and investigation reports, approvals, receipts, vouchers, opinions, consultant reports.",,PRC / GCIS / IGS
+Category 5 — Data & Datasets,category5data&datasets,Governance & document ontology,new_core,,,"IGS information category: master, transactional, reference, customer, employee, vendor, financial, operational, analytics and training data.",,PRC / GCIS / IGS
+"Category 6 — Systems, Software, Platforms & Technology",category6systemssoftwareplatforms&technology,Governance & document ontology,new_core,,,"IGS information category: ERP, HRMS, CRM, websites, source code, APIs, databases, cloud platforms, SaaS, integrations.",,PRC / GCIS / IGS
+"Category 7 — Access, Identity, Credentials & Secrets",category7accessidentitycredentials&secrets,Governance & document ontology,new_core,,,"IGS information category: user IDs, passwords, API keys, tokens, certificates, encryption keys, admin and portal credentials, biometrics.",,PRC / GCIS / IGS
+"Category 8 — Digital Assets, Media, Content & IP",category8digitalassetsmediacontent&ip,Governance & document ontology,new_core,,,"IGS information category: photos, video, audio, artwork, design files, campaigns, trademarks, patents, copyrights, brand assets.",,PRC / GCIS / IGS
+Category 9 — Physical Originals & Tangible Assets,category9physicaloriginals&tangibleassets,Governance & document ontology,new_core,,,"IGS information category: original contracts, deeds, certificates, minute books, sealed documents, physical archives, storage media.",,PRC / GCIS / IGS
+"Category 10 — Operational, Machine, IoT & Sensor Outputs",category10operationalmachineiot&sensoroutputs,Governance & document ontology,new_core,,,"IGS information category: machine logs, CCTV, GPS, weighbridge, biometric punch, access logs, sensor and tracking data.",,PRC / GCIS / IGS
+Category 11 — Human-Generated Working Materials,category11humangeneratedworkingmaterials,Governance & document ontology,new_core,,,"IGS information category: drafts, notes, spreadsheets, presentations, working papers, screenshots, chat exports, employee files.",,PRC / GCIS / IGS
+"Category 12 — Unclassified, Hybrid, Emerging & AI-Generated",category12unclassifiedhybridemerging&aigenerated,Governance & document ontology,new_core,,,"IGS information category: AI text/image/analysis outputs, prompt logs, ML outputs, AI-assisted drafts, blockchain/smart-contract outputs, legacy unknowns.",,PRC / GCIS / IGS

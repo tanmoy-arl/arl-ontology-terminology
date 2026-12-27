@@ -1,0 +1,30 @@
+Term A,Term B,Relationship,Issue Description,Recommendation,Severity
+Designation,Job Title,Synonyms,Two terms for the same concept used across SBUs.,"Adopt ""Designation"" as the single term; retire ""Job Title"".",High
+Position,Role,Overlap,Position (a seat) and Role (a bundle of duties) used interchangeably.,Define Position = seat; Role = duty bundle; update JDs.,High
+Department,Function,Overlap,"""Function"" and ""Department"" used for the same unit (e.g. Finance).",Function = enterprise discipline; Department = SBU unit.,High
+Department,Division,Overlap,Division and Department conflated in some org charts.,Standardize hierarchy: Function → Division → Department → Section.,Medium
+Headcount,Manpower,Synonyms,"Legacy ""Manpower"" vs modern ""Headcount/FTE"".",Adopt Headcount (count) and FTE (capacity); retire Manpower.,Medium
+Attrition,Turnover,Synonyms,"Same metric, two names, different formulas across SBUs.","Adopt ""Attrition""; standardize formula (exits/avg HC ×100).",High
+Objective,Goal,Overlap,Objective and Goal used interchangeably; Goal also means target value.,Objective = outcome; Target = numeric goal value.,High
+KPI,Measure,Overlap,KPI vs Measure vs Metric used loosely.,KPI = the indicator; Measure/Metric = its unit & formula.,Medium
+KPI,Target,Conflict,Target sometimes recorded as a KPI.,Separate KPI (indicator) from Target (value).,High
+Competency,Capability,Overlap,Competency (individual) vs Capability (org) conflated.,Competency = individual; Capability = org/team.,High
+Competency,Skill,Overlap,Skill used where Competency intended.,Skill = specific proficiency; Competency = broader behavior set.,Medium
+Salary,Compensation,Overlap,Salary used to mean whole package.,Salary = base only; Compensation = total monetary package.,Medium
+Grade,Job Level,Overlap,Grade (pay) and Level (career) conflated.,Grade = G-1..G-13; Level = Junior/Senior/Lead.,High
+Pay Band,Pay Scale,Synonyms,Two terms for the grade salary range.,"Adopt ""Pay Band"".",Low
+CTC,Total Rewards,Overlap,CTC (cost) vs Total Rewards (value proposition) conflated.,CTC = cost; Total Rewards = full package value.,Medium
+Manager (designation),Manager (people role),Conflict,"""Manager"" is both a grade-based title and a people-manager description.",Clarify in glossary; flag reporting manager vs designation.,High
+Engineer I / Engineer II,Junior / Assistant / Sub Assistant / Practical Engineer,Conflict,Multiple engineering ladders across SBUs (Engineer I/II vs Junior/Senior vs Sub Assistant vs Practical).,Single engineering ladder: Assistant → Junior → Engineer → Senior → Lead.,High
+Sales officer ladder,Territory/Area/Regional/Zonal/Divisional/National roles,Conflict,"Overlapping sales titles: Territory Officer/Sales Officer/TSO, Area/Regional/Zonal/Divisional/National Sales Manager.",Map to a single 6-level field-sales ladder.,High
+Grade scale,G-5A / G-7A / G-8A,Conflict,"Letter sub-variants (G-5A, G-7A, G-8A) break the numeric G-1..G-13 scale.",Reconcile sub-grades into the numeric scale or publish the full grade map.,High
+HR & Admin,People & Culture,Synonyms,"HR function named differently across SBUs (HR & Admin, HR & Administration, People & Culture, Human Resources).","Adopt ""People & Culture"" at corporate; map SBU labels.",Medium
+Finance & Accounts,Accounts & Finance,Inconsistent,Department naming order reversed across SBUs.,"Adopt one canonical name (""Finance & Accounts"").",Low
+Sukany,Helper / Worker,Overlap,"Local/Bengali workforce labels (Sukany, Loskor) without English equivalents.",Map local labels to standard English workforce categories.,Medium
+DEC / EEC / SAA / SEA,,Gap,CTC cost-component acronyms used without ratified definitions.,"Ratify definitions of DEC, EEC, SAA, SEA.",High
+FTE,,Gap,FTE referenced but no standard definition/formula documented.,Define FTE and pro-rating rules.,Medium
+Job Family,,Gap,No formal job-family taxonomy exists for competency mapping.,Define job-family taxonomy per L&D/PMS dependency.,Medium
+Potential,,Gap,No standardized potential-assessment methodology.,Define potential criteria and assessment tool.,Medium
+Capability,Capacity,Overlap,Capability (ability) vs Capacity (volume) frequently swapped.,Define both distinctly.,Medium
+Target,Threshold,Overlap,Target vs Threshold vs Actual not consistently distinguished.,Target = expected; Threshold = minimum acceptable; Actual = realized.,Medium
+Onboarding,Induction,Overlap,Induction (orientation event) vs Onboarding (full journey) conflated.,Onboarding = end-to-end; Induction = its orientation stage.,Low

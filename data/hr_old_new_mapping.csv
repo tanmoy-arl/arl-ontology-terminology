@@ -1,0 +1,41 @@
+Current / Legacy Term,Standard Term,HR Domain,Action,Notes
+Manpower,Headcount / FTE,Workforce Planning,Retire,"Use Headcount for count, FTE for capacity"
+Job Title,Designation,Job Architecture,Rename,Single preferred term
+Pay Scale,Pay Band,Job Architecture,Rename,
+Turnover,Attrition,Workforce Planning,Merge,Standardize formula
+Goal,Objective,Performance Management,Rename,Goal reserved for target value
+Measure / Metric,KPI (definition),Performance Management,Merge,
+Skill (for competency),Competency,Talent Management,Rename,Skill = specific proficiency
+Capacity (for ability),Capability,Organization Design,Rename,Capacity = volume
+Salary (for whole package),Compensation,Compensation & Benefits,Rename,Salary = base only
+Level (for grade),Job Grade,Job Architecture,Rename,Level = career progression
+Job Level,Job Level (kept),Job Architecture,Keep,Distinct from Grade
+Division,Division (kept),Organization & Structure,Keep,Define hierarchy position
+Business Unit,Strategic Business Unit (SBU),Organization & Structure,Rename,Formal term is SBU
+Department (for function),Function vs Department,Organization & Structure,Split,Function = discipline; Department = SBU unit
+HR & Administration,People & Culture,Organization & Structure,Rename,Corporate function name
+Human Resources,People & Culture,Organization & Structure,Rename,
+Accounts & Finance,Finance & Accounts,Organization & Structure,Rename,Canonical name
+Induction,Onboarding,Employee Experience,Merge,Induction = orientation stage
+Self-Appraisal,Self-Review,Performance Management,Rename,PMS stage terminology
+Supervisor Review,Manager Review,Performance Management,Rename,PMS stage terminology
+Multi-Rater Feedback,360° Feedback,Performance Management,Rename,
+Moderation,Calibration,Performance Management,Rename,
+Talent Matrix,Nine-Box Grid,Talent Management,Rename,
+Critical Role,Critical Position,Talent Management,Rename,
+Succession Management,Succession Planning,Talent Management,Rename,
+Training Hours,Learning Hours,Learning & Development,Rename,
+Development Plan,Individual Development Plan (IDP),Learning & Development,Rename,
+Remuneration,Compensation,Compensation & Benefits,Rename,
+Basic,Base Pay,Compensation & Benefits,Rename,
+Take-home,Net Pay,Compensation & Benefits,Rename,
+Incentive / Bonus,Variable Pay,Compensation & Benefits,Merge,
+Cost Center,Cost Centre,Organization & Structure,Rename,Spelling standard
+Sukany,Helper (grade mapping),Job Architecture,Map,Local label → standard category
+Loskor,Worker / Laborer,Job Architecture,Map,Local label → standard category
+Engineer I / Engineer II,Junior Engineer / Engineer,Job Architecture,Map,Single engineering ladder
+Sub Assistant Engineer,Assistant Engineer,Job Architecture,Map,Single engineering ladder
+Practical Engineer,Engineer (practical track),Job Architecture,Map,Flag track separately
+Territory Sales Officer,Territory Officer,Job Architecture,Merge,Field-sales ladder
+Area Sales Manager,Area Manager,Job Architecture,Merge,Field-sales ladder
+Regional Sales Manager,Regional Manager,Job Architecture,Merge,Field-sales ladder

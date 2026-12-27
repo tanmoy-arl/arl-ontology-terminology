@@ -1,0 +1,28 @@
+Document name,Entity,Functional area,Document type,Date / Version,Review status
+Akij_HR_Strategy_2026_2030_Extracted.txt,Corporate (People & Culture),HR Strategy,Strategic plan,"v2.0, 10 Aug 2026",Reviewed
+HR_Transformation_Assessment_and_Strategy.md,Corporate,HR Transformation,Assessment & strategy,n/d,Reviewed
+HR_Transformation_Phase1_Implementation_Deliverables.md,Corporate,HR Transformation,Implementation plan,n/d,Reviewed
+HC_SoD_DoA_Matrix_FY2026-31.md,Corporate,HR Governance,Governance matrix (SoD/DoA),FY2026-31,Reviewed
+PMS_Gap_Tracker.md,Corporate,Performance Management,Gap tracker,2026-08-23,Reviewed
+AKIJ_Resource_Strategy_Consolidated.md,Corporate,Corporate Strategy,Strategy consolidation,n/d,Reviewed
+AKIJ_Resource_Strategy_Capability_Process_Map.csv,Corporate (all SBU),Strategy,Capability & process map,n/d,Reviewed
+TOM_IMPLEMENTATION_BLUEPRINT.md,Corporate,Operating Model,Design blueprint,G-01,Reviewed
+TOM_MODULE_DESIGN.md,Corporate,Operating Model,Design spec,n/d,Referenced (not fully read)
+CONSOLIDATED_BUSINESS_REQUIREMENTS.md,Corporate,PM / BI platform,Business requirements,n/d,Reviewed
+BSC_Objective_KPI.csv,All SBU,Performance Management,BSC / KPI library,n/d,Reviewed (sample)
+BSC_KPI_Sheet.xlsx,Corporate,Performance Management,BSC sheet,n/d,Not reviewed (binary)
+C-Level_Common_KPIs_BSC.xlsx,Corporate,Performance Management,BSC,n/d,Reviewed (structure)
+Group Performance Scorecard - FILLED.xlsx,Corporate,Performance Management,Scorecard,n/d,Not reviewed (binary)
+Role_Responsibilities_Full.csv,Corporate,Job Architecture,Role register,n/d,Reviewed
+role_extract.csv,Corporate,Job Architecture,Role register,n/d,Reviewed
+Role_Remediation_Plan.docx,Corporate,Job Architecture,Remediation plan,n/d,Not reviewed (docx)
+employees-kpi-mapping.csv,All SBU,Performance Management,KPI mapping,n/d,Not reviewed
+supervisor_mapping.csv,All SBU,Job Architecture,Reporting lines,n/d,Reviewed (sample)
+DISCOVERY_AND_ARCHITECTURE.md,Corporate,Technology,Architecture,n/d,Not reviewed
+SYSTEM_ARCHITECTURE.md,Corporate,Technology,Architecture,n/d,Not reviewed
+ERP_INTEGRATION.md,Corporate,Technology,Integration spec,n/d,Not reviewed
+DATABASE_SCHEMA.md,Corporate,Technology,Schema,n/d,Not reviewed
+"ERP master data (iBOSDDD, PeopleDeskARL)",All SBU,Master data,Database (live),live,Reviewed (designation/dept/section)
+CTC analytics (ctc-mcp),All SBU,Finance / Compensation,Analytics (live),live,Reviewed
+Succession data (succession MCP),All SBU,Talent,Data (live),live,Not reviewed
+"Google Drive policy/SOP library (HR Domain, PMS, Roles & Responsibilities, AR Learning, HRBP Cluster)",All SBU,HR,Policy / SOP library,n/d,NOT REVIEWED — coverage gap

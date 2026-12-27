@@ -1,0 +1,24 @@
+Priority ID,Finding / Gap ref,Area,Priority,Rationale
+P-01,D-01/D-04/G-04,SBU / business count & term,Critical,Strategy-to-org traceability and scope depend on one authoritative entity count
+P-02,D-02/G-05,Cluster taxonomy (5 vs 7),Critical,"Cluster naming underpins reporting, HRBP coverage and TOM structure"
+P-03,D-15/G-08,Organizational hierarchy order,Critical,"Structure ambiguity blocks TOM, RACI and reporting"
+P-04,D-06,Net-profit label (NP/EAT/PAT/Net Income),Critical,Financial reporting and scorecard comparability depend on one profit definition
+P-05,D-10,KRA acronym collision,High,"Same acronym, two meanings (Key Result Area vs Key Responsibilities) risks mis-scoring"
+P-06,D-12/G-10,Position / Role / Designation / Job Title,High,JD-to-position traceability and master data depend on a clear job architecture
+P-07,D-18/D-22/G-16,Accountability / Responsibility / Grade / Level,High,Governance and pay integrity depend on these definitions
+P-08,D-26/G-20,Policy / SOP / Guideline / Standard / Framework,High,Control expectations and auditability depend on the document hierarchy
+P-09,G-01,CTC cost components (DEC/EEC/SAA/SEA),High,People-cost analytics are not auditable without ratified definitions
+P-10,D-07,Revenue variants (gross/net/group),High,Top-line comparability across SBUs
+P-11,D-27/D-28/G-18,BSC perspective naming,Medium,Scorecard consolidation consistency
+P-12,D-20/G-02,Attrition / FTE definitions,Medium,Workforce metric comparability
+P-13,D-23/G-19,Pay Band / Weightage terminology,Medium,Compensation and PMS consistency
+P-14,D-30/D-31/D-32,Leadership & manager role nomenclature,Medium,Manager-as-designation vs people-manager ambiguity
+P-15,D-11,Sales ladder (Territory→National),Medium,Field-sales career and pay alignment
+P-16,D-13,Engineering ladder variants,Medium,Engineering career and pay alignment
+P-17,G-22,DoA/SoD/D1-D4 propagation,Medium,Governance terms limited to one matrix
+P-18,G-12/G-13,Initiative / Program / Project taxonomy,Medium,Strategy-to-execution traceability
+P-19,G-17,Leading / lagging indicators,Low,Enables balanced KPIs
+P-20,G-23,"Business-specific terms (LC, CHA, DGDA, etc.)",Low,"Keep in SBU-level glossaries, not enterprise"
+P-21,G-24,"Local workforce labels (Sukany, Loskor)",Low,Map to standard categories for grade/pay
+P-22,G-11,Department master-data completeness,High,Org reporting blocked by incomplete master data
+P-23,G-14/G-15,Process ownership operationalization,Medium,Process-to-KPI traceability

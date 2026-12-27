@@ -1,0 +1,166 @@
+Term ID,Existing term,Existing definition,Domain,Sub-domain,Entity,Function,Source document,Source location
+T-001,Strategic Business Unit (SBU),A distinct legal business entity within the Group.,Organization Architecture,Organizational units,All SBU,Corporate,HR Strategy 2026-2030,§ Executive Summary
+T-002,Business,,Organization Architecture,Organizational units,Group,Corporate,Corporate Strategy Consolidated,§ Strategic Thesis (34 businesses)
+T-003,Business Entity,,Organization Architecture,Organizational units,Group,Corporate,Assessment brief,Objective
+T-004,Company,,Organization Architecture,Organizational units,All SBU,Corporate,Corporate Strategy / CTC,SBU names
+T-005,Cluster,"A grouping of SBUs (5 clusters: Corporate, Building Solutions, Consumer, Trading, Logistics).",Organization Architecture,Organizational units,Group,Corporate,HR Strategy 2026-2030,§ 7 TOM
+T-006,Cluster,"Grouping of SBUs (7 clusters incl. Building Materials, Essentials/FMCG, Healthcare, Technology, Mobility, Logistics).",Organization Architecture,Organizational units,Group,Corporate,Corporate Strategy Consolidated,§ 2 SBU Strategies
+T-007,Function,,Organization Architecture,Organizational units,All SBU,Corporate,SoD/DoA matrix,Function-wise SoD
+T-008,Department,,Organization Architecture,Organizational units,All SBU,Corporate,ERP masterDepartment / TOM,master data
+T-009,Division,,Organization Architecture,Organizational units,All SBU,Corporate,FR-1 org hierarchy,Business requirements FR-1
+T-010,Section,,Organization Architecture,Organizational units,All SBU,Corporate,role_extract.csv,Section column
+T-011,Unit,,Organization Architecture,Organizational units,All SBU,Corporate,HR Strategy,Domain list
+T-012,Team,,Organization Architecture,Organizational units,All SBU,Corporate,TOM blueprint,§ 2 hierarchy
+T-013,Cost Centre,,Organization Architecture,Organizational units,All SBU,Finance,ERP cost-centre config,master data
+T-014,Head of Department (HOD),,Organization Architecture,Roles / leaders,All SBU,Corporate,empHeadOfDepartment,ERP table
+T-015,Reporting Line,,Organization Architecture,Roles / leaders,All SBU,Corporate,TOM blueprint / supervisor_mapping,§ 2 hierarchy
+T-016,Organogram / Org Chart,,Organization Architecture,Structure artifacts,All SBU,Corporate,HR Strategy / Drive,Drive folders
+T-017,Vision,"""Be the benchmark of customer’s choice""",Strategy & Corporate Governance,Corporate identity,Group,Corporate,Corporate Strategy Consolidated,§ 1
+T-018,Mission,"""Ensure the best quality products and services through continuous improvement that benefits society and the environment.""",Strategy & Corporate Governance,Corporate identity,Group,Corporate,Corporate Strategy Consolidated,§ 1
+T-019,Values,Positivity | Ownership | Teamwork | Customer Orientation | Service Orientation,Strategy & Corporate Governance,Corporate identity,Group,Corporate,Corporate Strategy Consolidated,§ 1
+T-020,Core Competencies,Process orientation | Quality focused | Compliance | Cost efficiency | Innovation,Strategy & Corporate Governance,Corporate identity,Group,Corporate,Corporate Strategy Consolidated,§ 1
+T-021,Strategic Thesis,"Own, finance, connect and develop a diversified portfolio of 34 businesses across 7 clusters.",Strategy & Corporate Governance,Strategy,Group,Corporate,Corporate Strategy Consolidated,§ 1
+T-022,Corporate Goal,"G1-G3 overarching goals (spread, market share, gross margin).",Strategy & Corporate Governance,Strategy,Group,Corporate,Corporate Strategy Consolidated,§ 1
+T-023,Strategic Pillar,"P1-P4: Operational Excellence, Build & Diversify, Good Governance, Strategic Alliance.",Strategy & Corporate Governance,Strategy,Group,Corporate,Corporate Strategy Consolidated,§ 1
+T-024,Corporate Initiative,CI-01..CI-10 corporate initiatives.,Strategy & Corporate Governance,Strategy,Group,Corporate,Corporate Strategy Consolidated,§ 1
+T-025,Balanced Scorecard (BSC),,Strategy & Corporate Governance,Strategy,Group,Corporate,BSC files / HR Strategy,scorecards
+T-026,BSC Perspective,"Financial, Customer, Internal (Process), Learning & Growth.",Strategy & Corporate Governance,Strategy,Group,Corporate,BSC_Objective_KPI.csv / Consolidated,BSC Perspective col
+T-027,"People, L&G","People, Learning & Growth (4th BSC perspective label).",Strategy & Corporate Governance,Strategy,Group,Corporate,Corporate Strategy Consolidated,§ 1 Group BSC
+T-028,Cost-Growth Matrix,"Value Accelerator, Efficiency Protector, Growth at Risk, Recovery Required.",Strategy & Corporate Governance,Strategy,Group,HR,HR Strategy 2026-2030,§ 5A
+T-029,Business Mandate,"Start-up, Grow, Scale-up Vertical, Scale-up Horizontal.",Strategy & Corporate Governance,Strategy,Group,HR,HR Strategy 2026-2030,§ 5A
+T-030,Guiding Principle,"B.O.S.D.E.M.G. (business outcome, one enterprise, single accountability, digital by design, evidence, manager ownership, governance).",Strategy & Corporate Governance,Strategy,Group,HR,HR Strategy 2026-2030,§ 2
+T-031,Target Operating Model (TOM),,Operating Model & Process Architecture,Operating model,Group,Corporate,TOM blueprint,title
+T-032,Process,"A defined, repeatable set of activities converting inputs to outputs with an owner.",Operating Model & Process Architecture,Process,Group,Corporate,HR Strategy / TOM,§ 3 taxonomy
+T-033,Process Category,"Core/value-chain, Management/governance, Support/enabling.",Operating Model & Process Architecture,Process,Group,Corporate,TOM blueprint,§ 3
+T-034,Procure-to-Pay,,Operating Model & Process Architecture,Process (value chain),Group,Finance/Procurement,TOM blueprint,§ 3
+T-035,Order-to-Cash,,Operating Model & Process Architecture,Process (value chain),Group,Finance/Sales,TOM blueprint / strategy map,§ 3
+T-036,Plan-to-Produce,,Operating Model & Process Architecture,Process (value chain),Group,Operations,TOM blueprint,§ 3
+T-037,Hire-to-Retire,,Operating Model & Process Architecture,Process (value chain),Group,HR,TOM blueprint,§ 3
+T-038,Record-to-Report,,Operating Model & Process Architecture,Process (value chain),Group,Finance,TOM blueprint,§ 3
+T-039,S&OP,Sales & Operations Planning,Operating Model & Process Architecture,Process,All SBU,Operations,Capability/Process map,Process Requirement col
+T-040,Route-to-Market (RTM),,Operating Model & Process Architecture,Process,Consumer SBUs,Sales,Capability/Process map,Process Requirement col
+T-041,Activity,A discrete piece of work within a process.,Operating Model & Process Architecture,Process,Group,Corporate,SoD/DoA matrix,activity-level SoD
+T-042,Task,The smallest unit of work.,Operating Model & Process Architecture,Process,Group,Corporate,SoD/DoA matrix,activity-level SoD
+T-043,Workflow,,Operating Model & Process Architecture,Process,Group,Corporate,SoD/DoA matrix,approval workflow
+T-044,Accountability,Ownership of end result; cannot be delegated (single accountability).,Operating Model & Process Architecture,Ownership,Group,Corporate,HR Strategy,Guiding principle S
+T-045,Responsibility,Duty to perform assigned activities; can be shared.,Operating Model & Process Architecture,Ownership,Group,Corporate,HR Strategy,Domain list
+T-046,Authority,Formal right to decide and commit resources.,Operating Model & Process Architecture,Ownership,Group,Corporate,SoD/DoA matrix,DoA
+T-047,RACI,Responsible / Accountable / Consulted / Informed.,Operating Model & Process Architecture,Ownership,Group,Corporate,TOM blueprint,§ 4 raci_entries
+T-048,Capability,,Operating Model & Process Architecture,Capability,Group,Corporate,Capability/Process map,Capability Requirement col
+T-049,Process Owner,,Operating Model & Process Architecture,Ownership,Group,Corporate,TOM blueprint,§ 4 owner
+T-050,Single Accountability,Every end-to-end process has one accountable owner.,Operating Model & Process Architecture,Ownership,Group,Corporate,HR Strategy,Guiding principle S
+T-051,Position,,Job & Workforce Architecture,Job structure,All SBU,Corporate,ERP masterDesignation,intPositionId
+T-052,Designation,,Job & Workforce Architecture,Job structure,All SBU,Corporate,ERP masterDesignation / CTC,strDesignation (162+)
+T-053,Role,,Job & Workforce Architecture,Job structure,All SBU,Corporate,role_extract.csv,Role column
+T-054,Job Title,,Job & Workforce Architecture,Job structure,All SBU,Corporate,(reported synonym),
+T-055,Job Family,,Job & Workforce Architecture,Job structure,All SBU,Corporate,PMS Gap Tracker,G-004 / L1
+T-056,Job Grade,,Job & Workforce Architecture,Job structure,All SBU,Corporate,CTC grade summary,G-1..G-13
+T-057,Grade,"Pay grade G-1..G-13 (with sub-variants G-5A, G-7A, G-8A).",Job & Workforce Architecture,Job structure,All SBU,Compensation,CTC grade summary,grades
+T-058,Job Level,,Job & Workforce Architecture,Job structure,All SBU,Corporate,PMS Gap Tracker,
+T-059,Job Description (JD),,Job & Workforce Architecture,Job structure,All SBU,Corporate,SoD RULE-MAN-004,
+T-060,Role Profile,,Job & Workforce Architecture,Job structure,All SBU,Corporate,Drive (JD Role Profiles),Drive folder
+T-061,KRA,Key Responsibilities & Accountabilities (role register header).,Job & Workforce Architecture,Role register,All SBU,Corporate,Role_Responsibilities_Full.csv,KRA # column
+T-062,Headcount,,Job & Workforce Architecture,Workforce,All SBU,HR,CTC analytics,headcount
+T-063,FTE (Full-Time Equivalent),,Job & Workforce Architecture,Workforce,All SBU,HR,Corporate Strategy (AKIJ Consulting 355 FTE),
+T-064,Manpower,,Job & Workforce Architecture,Workforce,All SBU,HR,HR Strategy,§ 4 priority 1
+T-065,Workforce Capacity,,Job & Workforce Architecture,Workforce,All SBU,HR,HR Strategy,§ 5E
+T-066,Workforce Productivity,,Job & Workforce Architecture,Workforce,All SBU,HR,HR Strategy,§ 5E
+T-067,Attrition,,Job & Workforce Architecture,Workforce,All SBU,HR,HR Strategy / CTC,Early Attrition ≤5%
+T-068,Turnover,,Job & Workforce Architecture,Workforce,All SBU,HR,(reported synonym),
+T-069,Requisition,Approved request to create/fill a position.,Job & Workforce Architecture,Workforce,All SBU,HR,SoD RULE-MAN-001,
+T-070,Vacancy / Open Position,,Job & Workforce Architecture,Workforce,All SBU,HR,SoD RULE-MAN-002,
+T-071,Sukany,,Job & Workforce Architecture,Local workforce label,Ship SBUs,Operations,CTC designation,designation
+T-072,Loskor,,Job & Workforce Architecture,Local workforce label,Ship SBUs,Operations,CTC designation,designation
+T-073,Engineer I / Engineer II,,Job & Workforce Architecture,Engineering ladder,iBOS,Software,masterDesignation,strDesignation
+T-074,Sub Assistant Engineer,,Job & Workforce Architecture,Engineering ladder,All SBU,Engineering,CTC designation,designation
+T-075,Practical Engineer,,Job & Workforce Architecture,Engineering ladder,All SBU,Engineering,CTC designation,designation
+T-076,Objective,,Performance Management,Goal setting,Group,Corporate,BSC_Objective_KPI.csv,Objective col
+T-077,Goal,,Performance Management,Goal setting,Group,Corporate,PMS Gap Tracker (G-001),
+T-078,KPI,Key Performance Indicator,Performance Management,Measures,Group,Corporate,BSC_Objective_KPI.csv,KPI col
+T-079,KRA (Key Result Area),,Performance Management,Measures,Group,Corporate,(PM context),
+T-080,Measure / Metric,,Performance Management,Measures,Group,Corporate,HR Strategy,metric
+T-081,Target,,Performance Management,Measures,Group,Corporate,BSC_Objective_KPI.csv,Target col
+T-082,Weightage,Relative importance (%).,Performance Management,Measures,Group,Corporate,BSC / PMS,Weight col
+T-083,Rating,,Performance Management,Review,Group,Corporate,PMS Gap Tracker,
+T-084,Calibration,Moderation of ratings across managers/functions.,Performance Management,Review,Group,Corporate,PMS Gap Tracker G-006,
+T-085,Self-Review,,Performance Management,Review,Group,Corporate,PMS Gap Tracker G-003,
+T-086,Manager Review,,Performance Management,Review,Group,Corporate,PMS Gap Tracker G-003,
+T-087,360° / Multi-Rater Feedback,,Performance Management,Review,Group,Corporate,PMS Gap Tracker G-005,
+T-088,Check-in,,Performance Management,Review,Group,Corporate,PMS Gap Tracker G-002,
+T-089,PIP (Performance Improvement Plan),,Performance Management,Review,Group,Corporate,PMS Gap Tracker G-008,
+T-090,Goal Cascade,Corporate → BSC → Function → Team → Individual.,Performance Management,Goal setting,Group,Corporate,PMS Gap Tracker G-001,
+T-091,Actual,,Performance Management,Measures,Group,Corporate,BSC / PMS,
+T-092,Leading / Lagging Indicator,,Performance Management,Measures,Group,Corporate,(not found in sources),
+T-093,Competency,,People & Talent Management,Talent,Group,HR,PMS G-004 / role_extract,Competency Title
+T-094,Capability,,People & Talent Management,Talent,Group,HR,HR Strategy,§ 5A
+T-095,Skill,,People & Talent Management,Talent,Group,HR,role_extract (Functional Skills),
+T-096,Potential,,People & Talent Management,Talent,Group,HR,PMS G-007,
+T-097,Talent Pool,,People & Talent Management,Talent,Group,HR,HR Strategy,
+T-098,Successor,,People & Talent Management,Talent,Group,HR,Succession MCP,
+T-099,Succession Planning,,People & Talent Management,Talent,Group,HR,HR Strategy,§ 5A
+T-100,Readiness,Ready Now / Ready <2 years / Develop.,People & Talent Management,Talent,Group,HR,HR Strategy / PMS,§ 5A
+T-101,Leadership Readiness,"≥75% initially, ≥85% by 2030.",People & Talent Management,Talent,Group,HR,HR Strategy,§ 5A
+T-102,Critical Position / Critical Role,,People & Talent Management,Talent,Group,HR,HR Strategy,§ 5A
+T-103,Nine-Box / Talent Matrix,,People & Talent Management,Talent,Group,HR,HR Strategy / PMS G-007,
+T-104,IDP (Individual Development Plan),IDP completion ≥90%.,People & Talent Management,Talent,Group,HR,HR Strategy,§ 5A
+T-105,Successor Coverage,Critical-Position Successor Coverage ≥80% FY27.,People & Talent Management,Talent,Group,HR,HR Strategy,§ 5A
+T-106,Dealer,,Business & Operations,Distribution,All SBU,Sales,Strategy consolidated,SBU goals
+T-107,Distributor,,Business & Operations,Distribution,Consumer SBUs,Sales,Capability/Process map,
+T-108,Outlet,,Business & Operations,Distribution,Retail SBUs,Sales,Strategy consolidated,
+T-109,Showroom,,Business & Operations,Distribution,ACEL,Sales,Strategy consolidated,
+T-110,Key Account (KAM),,Business & Operations,Sales,All SBU,Sales,Capability/Process map,
+T-111,OEM,,Business & Operations,Manufacturing,Manufacturing SBUs,Operations,Capability/Process map,
+T-112,Greenfield,,Business & Operations,Manufacturing/expansion,All SBU,Operations,Strategy consolidated,
+T-113,Utilisation,Utilisation ≥95% / ramp targets.,Business & Operations,Manufacturing,Manufacturing SBUs,Operations,Strategy consolidated,
+T-114,SKU,,Business & Operations,Product,Consumer SBUs,Category,Strategy consolidated,
+T-115,Route-to-Market (RTM),,Business & Operations,Distribution,Consumer SBUs,Sales,Capability/Process map,
+T-116,Turnaround,,Business & Operations,Strategy theme,Trading/Tech SBUs,Corporate,Strategy consolidated,
+T-117,G2G,Government-to-government.,Business & Operations,Trading,DyTCL,Trading,Strategy consolidated,
+T-118,B2B / B2C,,Business & Operations,Sales model,All SBU,Sales,Capability/Process map,
+T-119,S&OP,,Business & Operations,Operations,All SBU,Operations,Capability/Process map,
+T-120,Revenue,,Finance & Commercial,Top-line,All SBU,Finance,Strategy consolidated,
+T-121,Net Revenue,,Finance & Commercial,Top-line,All SBU,Finance,Strategy consolidated,
+T-122,Gross Revenue,,Finance & Commercial,Top-line,All SBU,Finance,Strategy consolidated,
+T-123,Group Revenue,,Finance & Commercial,Top-line,Group,Finance,Strategy consolidated,
+T-124,Net Profit (NP),,Finance & Commercial,Profit,All SBU,Finance,Strategy consolidated,
+T-125,EAT (Earnings After Tax),,Finance & Commercial,Profit,All SBU,Finance,Strategy consolidated,
+T-126,PAT (Profit After Tax),,Finance & Commercial,Profit,All SBU,Finance,Strategy consolidated,
+T-127,Net Income,,Finance & Commercial,Profit,All SBU,Finance,Strategy consolidated,
+T-128,EBITDA,,Finance & Commercial,Profit,All SBU,Finance,Strategy consolidated,
+T-129,Gross Margin (GM),,Finance & Commercial,Margin,All SBU,Finance,Strategy consolidated,
+T-130,ROI,,Finance & Commercial,Returns,All SBU,Finance,Strategy consolidated,
+T-131,ROCE,,Finance & Commercial,Returns,Group,Finance,Strategy consolidated,
+T-132,WACC,,Finance & Commercial,Returns,Group,Finance,Strategy consolidated,
+T-133,CCC (Cash Conversion Cycle),≤60 days.,Finance & Commercial,Cash,Group,Finance,Strategy consolidated,
+T-134,DSO / DPO / DIO,,Finance & Commercial,Cash,Trading SBUs,Finance,Strategy consolidated,
+T-135,Working Capital (WC),,Finance & Commercial,Cash,All SBU,Finance,Strategy consolidated,
+T-136,Intercompany (IC),,Finance & Commercial,Group finance,Group,Finance,Strategy consolidated,
+T-137,LC (Letter of Credit),,Finance & Commercial,Trade finance,Trading SBUs,Finance,Strategy consolidated,
+T-138,CTC (Cost to Company),,Finance & Commercial,People cost,All SBU,Compensation,CTC MCP,
+T-139,DEC,,Finance & Commercial,People cost component,All SBU,Compensation,CTC MCP,total_dec
+T-140,EEC,,Finance & Commercial,People cost component,All SBU,Compensation,CTC MCP,total_eec
+T-141,SAA,,Finance & Commercial,People cost component,All SBU,Compensation,CTC MCP,total_saa
+T-142,SEA,,Finance & Commercial,People cost component,All SBU,Compensation,CTC MCP,total_sea
+T-143,Compa-Ratio,,Finance & Commercial,People cost,All SBU,Compensation,CTC internal equity,
+T-144,Capex,,Finance & Commercial,Investment,All SBU,Finance,Strategy consolidated,
+T-145,Delegation of Authority (DoA),,"Risk, Compliance & Internal Control",Authority,Group,Governance,SoD/DoA matrix,
+T-146,Segregation of Duties (SoD),,"Risk, Compliance & Internal Control",Control,Group,Governance,SoD/DoA matrix,
+T-147,Decision Class (D1-D4),"D1 auto-execute, D2 auto-recommend, D3 human approval, D4 senior authority.","Risk, Compliance & Internal Control",Authority,Group,Governance,SoD/DoA matrix,§ (b)
+T-148,Maker-Checker,Requester cannot approve own decision (RULE-GOV-002).,"Risk, Compliance & Internal Control",Control,Group,Governance,SoD/DoA matrix,
+T-149,Policy,,"Risk, Compliance & Internal Control",Governance,Group,Governance,HR Strategy,lifecycle standard
+T-150,SOP,Standard Operating Procedure.,"Risk, Compliance & Internal Control",Governance,Group,Governance,HR Strategy,lifecycle standard
+T-151,Procedure,,"Risk, Compliance & Internal Control",Governance,Group,Governance,(reported synonym),
+T-152,Guideline,,"Risk, Compliance & Internal Control",Governance,Group,Governance,HR Strategy,domain list
+T-153,Standard,,"Risk, Compliance & Internal Control",Governance,Group,Governance,HR Strategy,domain list
+T-154,Framework,,"Risk, Compliance & Internal Control",Governance,Group,Governance,HR Strategy,domain list
+T-155,Control,,"Risk, Compliance & Internal Control",Control,Group,Governance,SoD/DoA matrix,
+T-156,Compliance,,"Risk, Compliance & Internal Control",Governance,Group,Governance,HR Strategy,KPI-07
+T-157,Audit,,"Risk, Compliance & Internal Control",Assurance,Group,Governance,SoD/DoA matrix,
+T-158,ERP,,"Technology, Digital & Data Governance",Systems,Group,IT,ERP_INTEGRATION / Strategy,
+T-159,HRMS,,"Technology, Digital & Data Governance",Systems,Group,IT/HR,Strategy (PeopleDesk HRMS),
+T-160,DWH (Data Warehouse),,"Technology, Digital & Data Governance",Data,Group,IT,HR Strategy / Business requirements,
+T-161,Master Data,,"Technology, Digital & Data Governance",Data,Group,IT,CI-05 / HR Strategy,
+T-162,System of Record,,"Technology, Digital & Data Governance",Data,Group,IT,HR Strategy lifecycle,
+T-163,SaaS,,"Technology, Digital & Data Governance",Delivery model,iBOS,IT,Strategy consolidated,
+T-164,AMC (Annual Maintenance Contract),,"Technology, Digital & Data Governance",Delivery model,Tech SBUs,IT,Capability/Process map,
+T-165,Data Accuracy,≥98% target.,"Technology, Digital & Data Governance",Data governance,Group,IT/HR,HR Strategy,§ 5D

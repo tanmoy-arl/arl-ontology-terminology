@@ -1,0 +1,121 @@
+HR Domain,Term,Standard Definition,Scope / Usage,Source / Reference
+Organization & Structure,Organization (Group / Enterprise),"The entire legal and management entity (Akij Resource Ltd.) comprising all Strategic Business Units, corporate functions and support services under a single governing structure.","Used for group-level statements; ""the Organization"" refers to ARL group, not a single SBU.",HR Strategy 2026-2030
+Organization & Structure,Strategic Business Unit (SBU),"A distinct legal business entity within the Group with its own mandate, leadership, P&L and workforce. ARL operates 42 SBUs across five clusters.","The unit of analysis for SBU-level workforce, cost, KPI and succession reporting.",HR Strategy; CTC SBU register
+Organization & Structure,Cluster,"A grouping of SBUs for federated management and reporting: Corporate (1), Building Solutions (6), Consumer (7), Trading (13), Logistics (12).",Used for cluster-level governance and Cluster HR Head accountability.,HR Strategy 2026-2030
+Organization & Structure,Function,"A horizontal grouping of work by discipline that spans SBUs (e.g. Finance, HR, Sales, Operations).",Distinct from Department (see below); functions are enterprise-level disciplines.,HR Strategy; SoD/DoA matrix
+Organization & Structure,Department,"A formal organizational unit within an entity/SBU that owns a defined set of activities and has a Head of Department (e.g. Accounts & Finance, Software Development).",The reporting unit below function/division; owns a cost centre.,masterDepartment; org charts
+Organization & Structure,Division,"A mid-level organizational segment between function and department, usually business/geographic (e.g. a product division).",Use only when a distinct divisional layer exists; do not use interchangeably with Department.,Draft
+Organization & Structure,Section,A sub-unit of a department grouping closely related roles or tasks (e.g. Payroll Section).,Lowest structural label in common use; below Department.,hcm.tblDepartmentSectionCostCenterConfig
+Organization & Structure,Unit,"A small operational team, often non-standardized (e.g. Factory Unit, Support Unit).",Use sparingly; prefer Section for standard structures.,Draft
+Organization & Structure,Cost Centre,The accounting/reporting node to which employee cost and budget are attached.,"Standard for budget, payroll and CTC reporting.",ERP cost-centre config
+Organization & Structure,Head of Department (HOD),"The accountable role for a department (may or may not hold the designation ""Manager"").","Use to describe accountability, not as a job title.",empHeadOfDepartment
+Organization & Structure,Reporting Line,The chain through which a role reports upward to its manager.,Solid vs dotted (functional/matrix) lines must be flagged.,Draft
+Organization Design,Organization Design,"The deliberate arrangement of roles, structure, spans and layers to deliver strategy efficiently.","Covers spans-and-layers review, role architecture, grade alignment.",HR Strategy 5E
+Organization Design,Capability,"The proven ability of the organization or a person to deliver a required outcome, combining skills, knowledge, systems and behaviors.",Organizational capability ≠ individual skill.,HR Strategy
+Organization Design,Process,"A defined, repeatable set of activities that converts inputs into outputs with an owner, controls and a KPI.",End-to-end; each process has one accountable owner.,HR Strategy guiding principle S
+Organization Design,Activity,A discrete piece of work within a process; assignable to a role.,Below process in the Goal→Process→Activity→Task chain.,SoD/DoA matrix
+Organization Design,Task,The smallest unit of work; a specific instruction-level step within an activity.,Used in SoD/DoA activity-level mapping.,REG-05
+Organization Design,Accountability,Ownership of the end result of a process or decision; cannot be delegated (single accountability).,One accountable owner per end-to-end process.,Guiding principle S
+Organization Design,Responsibility,The duty to perform assigned activities; can be shared and delegated.,Multiple people can be responsible; only one accountable.,Guiding principle S
+Organization Design,Authority,The formal right to make decisions and commit resources within defined limits (see DoA).,Always bounded by DoA thresholds.,DoA matrix
+Organization Design,Span of Control,The number of direct reports a manager oversees.,Used in spans-and-layers review.,HR Strategy 5E
+Organization Design,Management Layer,"A level in the leadership hierarchy (e.g. Executive, Senior Management, Middle Management, Frontline).",Standard for layers analysis.,HR Strategy
+Organization Design,Organogram / Org Chart,"The graphical representation of structure, roles and reporting relationships.",Maintained from the role register/system of record.,PeopleDesk
+Organization Design,Delegation of Authority (DoA),"The formal matrix defining who may prepare, review, approve and execute each decision, with financial thresholds.",D1-D4 decision classes; enforced systemically.,SoD/DoA matrix
+Organization Design,Segregation of Duties (SoD),The control that splits incompatible duties (e.g. request vs approve) across different roles to prevent error/fraud.,SOD-1..7 rules; maker-checker principle.,SoD matrix
+Workforce Planning,Workforce Planning,"The structured process of forecasting the number and type of people needed to deliver strategy, and closing gaps.",Quarterly reforecasting aligned to SBU plans.,HR Strategy 5E
+Workforce Planning,Manpower,The total people required/available for a scope of work (legacy term).,Replace with Headcount or FTE in formal documents.,Legacy
+Workforce Planning,Headcount,"The count of employees (filled positions), regardless of part-time status.",The standard measure for staffing levels.,CTC/HRIS
+Workforce Planning,FTE (Full-Time Equivalent),A normalized measure of labor: 1.0 FTE = one full-time employee; part-time/contract work is pro-rated.,"Use for capacity and productivity, not for payroll headcount.",Draft
+Workforce Planning,Workforce Capacity,The available productive hours/output capability of the workforce relative to demand.,Used in capacity-utilization analysis.,HR Strategy 5E
+Workforce Planning,Workforce Productivity,Output (revenue/profit/volume) produced per employee or per FTE.,Revenue per employee / profit per employee; KPI-01 input.,CTC/scorecard
+Workforce Planning,Requisition,"A formal, approved request to create or fill a position (new or backfill).",Seven-stage tracker; no recruitment without approved workforce plan & budget.,RULE-MAN-001; E2
+Workforce Planning,Vacancy / Open Position,An approved position that is unfilled.,Gate condition for recruitment (RULE-MAN-002).,SoD matrix
+Workforce Planning,Attrition / Turnover,The rate at which employees leave the organization over a period.,Standardize formula: (exits / avg headcount) x 100.,Scorecard
+Workforce Planning,Early Attrition,Employees who leave within a defined short window of joining (target ≤5% within 60 days).,First 60 days is the ARL standard window.,HR Strategy
+Job Architecture,Job,The set of duties and responsibilities performed by one or more positions.,Job ≠ Position ≠ Person.,Draft
+Job Architecture,Job Family,"A grouping of jobs with related work and similar competencies (e.g. Sales, Engineering, HR).",Basis for competency mapping and career paths.,PMS (L1 Job/grade/family)
+Job Architecture,Job Role,A specific bundle of responsibilities within a job family (e.g. Payroll Specialist).,Used for role-based competency profiles.,Draft
+Job Architecture,Position,"A single approved seat in the structure, identified by a position code; can be filled or vacant.",One position = one headcount slot.,masterDesignation.intPositionId
+Job Architecture,Job Grade,A level in the job evaluation structure that determines pay band and level (G-1 … G-13).,Standard ARL grade scale; see grade architecture note.,CTC grade summary
+Job Architecture,Job Level,"A career/level band within a job family (e.g. Junior, Senior, Lead).","Distinct from Grade: level = progression, grade = pay band.",Draft
+Job Architecture,Designation / Job Title,"The named title assigned to a position (e.g. Senior Officer, AGM).","The single preferred term is Designation; retire ""Job Title"" as duplicate.",masterDesignation
+Job Architecture,Pay Band / Salary Range,The min-mid-max salary range attached to a grade.,RULE-MAN-005; no offer outside band without CFO+CPO approval.,SoD matrix
+Job Architecture,Job Description (JD),"The approved statement of a position’s purpose, duties, accountabilities and requirements.",RULE-MAN-004; required before recruitment.,SoD matrix
+Job Architecture,Role Profile,A competency-based view of a role (competencies + proficiency levels) used for assessment and development.,Distinct from JD (duties).,PMS
+Job Architecture,Job Evaluation,The systematic method of sizing jobs to assign grades.,Basis for grade alignment across SBUs.,Draft
+Talent Management,Talent Management,"The integrated practices to attract, identify, develop, deploy and retain the people the organization needs.","Covers succession, pools, readiness, IDPs.",HR Strategy 5A
+Talent Management,Competency,"An observable, measurable behavior or skill that drives effective performance in a role.",Role-based competency profiles (ARL Integrated Competency Framework).,HR Strategy 5A
+Talent Management,Capability,"The overall ability of the organization/team to deliver an outcome (aggregates skills, processes, tools).",Use for org/team level; Competency for individual level.,HR Strategy
+Talent Management,Skill,"A specific, learnable proficiency (e.g. Python, negotiation).",Sub-component of competency.,Draft
+Talent Management,Potential,The assessed capacity to grow into larger/higher roles over time.,Input to the Performance × Potential (9-box) matrix.,PMS G-007
+Talent Management,Talent Pool,A curated group of high-potential/high-performing employees targeted for development.,Feeds succession coverage.,HR Strategy
+Talent Management,Successor,A named individual identified as able to fill a critical position.,Recorded in succession plans with readiness.,Succession MCP
+Talent Management,Succession Planning,The process of identifying critical positions and developing successors to ensure continuity.,"Critical-Position Successor Coverage ≥80% FY27, ≥90% by 2030.",HR Strategy 5A
+Talent Management,Readiness,The assessed time-to-ready of a successor: Ready Now / Ready <2 years / Develop.,Feeds Leadership Readiness ≥75% → ≥85%.,HR Strategy; PMS
+Talent Management,Critical Position,"A role whose vacancy would materially disrupt strategy or operations, or which is hard to replace.",Requires a named successor.,HR Strategy 5A
+Talent Management,Nine-Box Grid,A 3x3 matrix of Performance × Potential used to segment talent.,Standard calibration output.,HR Strategy 5A
+Talent Management,High Potential (HiPo),Employees assessed with high potential for future leadership.,Enter Talent Pool.,Draft
+Talent Management,Leadership Pipeline,"The bench of ready leaders for key roles, from manager to C-suite.",Outcome of succession + readiness.,HR Strategy 5A
+Performance Management,Performance Management (PMS),"The continuous process of setting objectives, tracking, reviewing and rewarding performance.","Covers goal setting, check-ins, reviews, calibration, reward linkage.",PMS Gap Tracker
+Performance Management,Objective,"A specific, measurable result an individual/team is expected to achieve in a period.",SMART; cascades from Corporate → BSC → Function → Team → Individual.,PMS G-001
+Performance Management,Key Result Area (KRA),A broad area of responsibility for which a role is held accountable.,"Use for responsibility areas, not measures.",Draft
+Performance Management,Key Performance Indicator (KPI),A quantified measure of progress toward an objective.,"Every KPI has a target, weight, owner and data source.",PMS
+Performance Management,Target,The numeric level of a KPI to be achieved by a date.,Distinct from actual and from threshold.,PMS
+Performance Management,Measure / Metric,"The unit and formula by which a KPI is computed (e.g. %, BDT mn, days).","Synonym for the KPI definition; prefer ""KPI definition"".",Draft
+Performance Management,Weightage,The relative importance (percentage) assigned to a KPI or objective.,Weights sum to 100% per scorecard.,PMS P-004
+Performance Management,Rating,The assessed performance level on the rating scale after review and calibration.,Subject to calibration; rater cannot self-approve.,PMS; SOD-5
+Performance Management,Calibration,The moderation of ratings across managers/functions to ensure consistency and fairness.,Calibration committee + documented decisions.,PMS G-006
+Performance Management,Performance Cycle,The defined period (e.g. annual) and stages of the performance process.,Configurable in PMS.,PMS
+Performance Management,Self-Review,The employee’s own assessment of achievements and evidence.,Stage 03 of the performance process.,PMS G-003
+Performance Management,Manager Review,The manager’s evaluation of performance and competency with feedback.,Stage 04 of the performance process.,PMS G-003
+Performance Management,360° / Multi-Rater Feedback,"Structured feedback from manager, peers, subordinates and stakeholders.",Stage 05; requires rater rules + anonymity.,PMS G-005
+Performance Management,Check-in,A periodic (continuous) progress conversation between manager and employee.,Stage 02; not a once-a-year event.,PMS G-002
+Performance Management,PIP (Performance Improvement Plan),A time-bound plan to correct underperformance.,Triggered by low ratings/red flags.,PMS G-008
+Performance Management,Goal Cascade,The translation of corporate strategy into individual objectives via BSC and functional scorecards.,Corporate-to-individual KPI cascade.,HR Strategy 5F
+Learning & Development,Learning & Development (L&D),The function and practices that build employee skills and capabilities.,"Includes Akij Learning Academy (functional, leadership, digital, business, governance).",HR Strategy 5A
+Learning & Development,Skill,A specific learnable proficiency (as in Talent domain).,See Talent Management.,Draft
+Learning & Development,Competency Gap,The difference between required and current competency for a role.,Drives development plans.,PMS G-004
+Learning & Development,Learning Path,A sequenced set of learning interventions to reach a target competency/role.,Role-based.,HR Strategy
+Learning & Development,Development Plan,"An agreed set of development actions (learning, coaching, exposure) for an individual.",Output of performance/development reviews.,PMS G-008
+Learning & Development,Individual Development Plan (IDP),"A personal, documented plan of development actions and timelines.",IDP completion ≥90%.,HR Strategy
+Learning & Development,Training Needs Analysis (TNA),The systematic identification of skills gaps across a population.,Input to L&D plans.,Draft
+Learning & Development,Learning Hours,Hours of formal learning completed per employee per period.,KPI under Leadership & Succession.,HR Strategy 5A
+Learning & Development,Training ROI,The business return (performance/productivity) attributable to learning investment.,KPI under Leadership & Succession.,HR Strategy 5A
+Compensation & Benefits,Compensation,All monetary elements of the employment package (base + variable + allowances).,The umbrella term; Salary is a component.,Draft
+Compensation & Benefits,Salary / Base Pay,"The fixed, guaranteed monthly/annual cash component.",Excludes variable pay and one-off allowances.,CTC
+Compensation & Benefits,Gross Pay,Earnings before statutory and voluntary deductions.,Payroll term.,Payroll
+Compensation & Benefits,Net Pay,"Take-home pay after deductions (tax, PF, etc.).",Payroll term.,Payroll
+Compensation & Benefits,Allowance,"A specific cash addition for a purpose (e.g. house, transport, TADA).",Defined per policy.,CTC cost drivers
+Compensation & Benefits,Variable Pay / Incentive / Bonus,"Performance-linked pay above base (e.g. annual bonus, incentives).",Approved 30% performance-based component where applicable.,HR Strategy 5F
+Compensation & Benefits,Increment,"A periodic increase to base salary, usually merit-based.",Linked to performance & budget (RULE-MAN-003).,SoD matrix
+Compensation & Benefits,Total Rewards,The full value proposition: compensation + benefits + development + recognition + work experience.,Broader than CTC.,Draft
+Compensation & Benefits,CTC (Cost to Company),The total annual cost of employing a person (base + allowances + employer contributions + variable).,Standard cost measure; used across CTC analytics.,CTC MCP
+Compensation & Benefits,Grade,The pay grade (G-1 … G-13) to which a position is assigned.,See Job Architecture.,CTC grade summary
+Compensation & Benefits,Pay Band / Salary Range,Min-mid-max for a grade (as in Job Architecture).,RULE-MAN-005.,SoD matrix
+Compensation & Benefits,Internal Equity,Fairness of pay for comparable roles/value within the organization.,KPI under rewards.,HR Strategy 5F
+Compensation & Benefits,Compa-Ratio,Employee salary relative to the mid-point of their pay band (salary / midpoint).,Used for internal equity review.,CTC internal equity
+Compensation & Benefits,DEC / EEC / SAA / SEA,ARL cost-component families in the CTC model (DEC = Direct Employee Cost; EEC / SAA / SEA = other cost categories).,Definitions must be ratified; used in CTC analytics.,CTC MCP
+Compensation & Benefits,Market Benchmark,Comparison of ARL pay to external market (PayScale + survey).,Used for competitiveness review.,CTC market benchmark
+Employee Experience,Employee Experience,The end-to-end perception of the employee journey from attraction to alumni.,"Covers engagement, culture, wellbeing, service.",HR Strategy 5F/priorities
+Employee Experience,Engagement,The emotional commitment and discretionary effort of employees.,Engagement & Culture Index ≥80%.,Scorecard
+Employee Experience,Retention,"The ability to keep employees, especially critical talent.",Critical Talent Retention ≥95%.,KPI-04
+Employee Experience,Turnover / Attrition,Employees leaving (as in Workforce Planning).,Standardize formula.,Scorecard
+Employee Experience,Employee Relations,"Management of the employer-employee relationship, discipline, grievances and compliance.",HR function area.,SoD matrix
+Employee Experience,Grievance,A formal employee complaint about a workplace matter.,Resolution within 7 working days.,HR Strategy
+Employee Experience,Exit Interview,A structured conversation with a departing employee to capture reasons and risks.,Feeds attrition analysis.,PeopleDesk exit module
+Employee Experience,Recognition,Formal/informal acknowledgment of contribution.,"Linked to contribution, not tenure.",HR Strategy 5F
+Employee Experience,Onboarding,The process of integrating a new employee into the organization.,From offer acceptance to productivity.,Lifecycle
+Employee Experience,Offboarding / Separation,"The process of an employee leaving, including F&F settlement and access revocation.",Access revoked before final settlement (SoD).,SoD matrix
+HR Governance,HR Governance,"The framework of policy, decision rights, controls and assurance that keeps HR decisions compliant and effective.",Owner: CPO; P3 Good Governance alignment.,HR Strategy
+HR Governance,Policy,A formal statement of principles and rules that govern behavior/decisions.,Mandatory; higher than SOP.,HR Strategy
+HR Governance,Process,"End-to-end activities with an owner, controls and KPI (as in Organization Design).",Each has one accountable owner.,Guiding principle S
+HR Governance,SOP (Standard Operating Procedure),Step-by-step instructions to execute a process consistently.,Subordinate to Policy; task-level detail.,Lifecycle standard
+HR Governance,Guideline,Recommended (non-mandatory) practice to aid consistent execution.,"Advisory, not mandatory.",Draft
+HR Governance,Standard,"A defined, required specification or level of performance (e.g. data accuracy ≥98%).",Measurable and mandatory.,HR Strategy
+HR Governance,Framework,"A structured set of concepts, components and rules that organizes an area (e.g. Competency Framework).",Reference architecture.,HR Strategy
+HR Governance,Control,A specific safeguard (preventive/detective) that ensures a process behaves as intended.,RULE-MAN / RULE-GOV controls.,SoD matrix
+HR Governance,Compliance,"Conformance to law, policy, standard and DoA.",Governance & Compliance Score ≥95%.,KPI-07
+HR Governance,Audit,Independent verification of conformance and control effectiveness.,Internal Audit is an independent separator.,SoD matrix
+HR Governance,Decision Class (D1-D4),"ARL classification of decisions by autonomy: D1 auto-execute, D2 auto-recommend+oversight, D3 human approval, D4 senior authority.",D3/D4 always require a human approver.,SoD/DoA matrix
+HR Governance,Maker-Checker,The control that the person who prepares a transaction cannot approve it (RULE-GOV-002).,Enforced systemically.,SoD matrix

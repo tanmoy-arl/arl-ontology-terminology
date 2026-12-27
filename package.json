@@ -1,0 +1,42 @@
+{
+  "name": "arl-ontology-terminology",
+  "version": "1.0.0",
+  "description": "AKIJ Resource (ARL) consolidated ontology and terminology skill for AI agents (OpenCode, Codex, Claude Code).",
+  "keywords": [
+    "agent-skill",
+    "ontology",
+    "terminology",
+    "glossary",
+    "akij",
+    "arl",
+    "hr",
+    "sop",
+    "governance"
+  ],
+  "license": "MIT",
+  "bin": {
+    "arl-ontology-terminology": "bin/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "references",
+    "data",
+    "scripts",
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "test": "node bin/install.js --target /tmp/arl-skill-test --force"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tanmoy-arl/arl-ontology-terminology.git"
+  },
+  "homepage": "https://github.com/tanmoy-arl/arl-ontology-terminology#readme",
+  "bugs": {
+    "url": "https://github.com/tanmoy-arl/arl-ontology-terminology/issues"
+  }
+}

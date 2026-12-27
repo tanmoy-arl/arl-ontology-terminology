@@ -1,0 +1,12 @@
+Category,Role / Owner,Item,Detail,Status
+Ownership,Chief People Officer (CPO),Terminology dictionary owner,Accountable for the approved dictionary and change control,Proposed
+Custody,CoE Governance / PM Lead,Dictionary custodian,Maintains the master workbook and revision history,Proposed
+Change control,CoE Governance,Change request intake,New/changed terms submitted via change request,Proposed
+Change control,CPO + relevant CoE Lead,Approval of changes,Material changes require CPO approval,Proposed
+Change control,All CoEs + Cluster HR,Impact review,"Assess impact on documents, systems, JDs before adoption",Proposed
+Publication,People Systems & Analytics,Publication & rollout,Publish dictionary to DMS/HR portal; notify stakeholders,Proposed
+Review cadence,CPO,Annual review,Full dictionary review annually (see Sheet 08),Proposed
+Review cadence,CoE Governance,Periodic review,New/changed terminology reviewed quarterly,Proposed
+Approval,Management Committee,Sign-off,Endorse the standard dictionary,Pending
+Approval,Group CEO / Authorized Authority,Final approval,Ratify the terminology dictionary as official reference,Pending
+Revision history,Draft prepared (inventory + glossary + mapping),CoE Performance Management Lead,2026-12-17,Draft

@@ -1,0 +1,15 @@
+Domain,Standardization subject,Entity A terminology,Entity B terminology,Entity C terminology,Other,Identified inconsistency,Remarks
+Organization Architecture,SBU / business count,HR Strategy: 42 SBUs,Corporate Strategy: 34 businesses,Business Requirements: 56 SBU,—,Three different portfolio counts,Critical; reconcile to one register
+Organization Architecture,Cluster taxonomy,HR Strategy: 5 clusters,Corporate Strategy: 7 clusters,—,—,Different cluster count and names,Critical; map 5-cluster vs 7-cluster view
+Organization Architecture,Building-materials cluster name,HR: Building Solutions,Corporate: Building Materials,—,—,"Same cluster, different name",Confirm equivalence
+Organization Architecture,Group name,Akij Resource,AKIJ Resource,Akij Resources,—,Three spellings of group name,Adopt one
+Finance & Commercial,Net profit term,"NP (ACCL, AIL)","EAT (AEL, Bongo, SAT&HS)",PAT (AEL) / Net Income (ACEL),—,Four labels for net profit,Standardize
+Organization Architecture,Entity name suffix,Akij Cement Company,Akij Cement Company Ltd.,ACCL (code),OnAir / ORCA / ENOVAR (brands),Legal name vs code vs brand,Define naming convention
+Organization Architecture,Logistics entity,Akij Logistics Ltd (CTC),Akij Logistics (strategy),ALL (code),—,Naming variants,Adopt canonical name
+Organization Architecture,Building Solutions split,ABSL (Asphalt),ABSL (Lube/Bitumen),Akij Building Solutions Limited,—,One legal entity split into multiple strategy units,Clarify SBU granularity
+Strategy & Corporate Governance,4th BSC perspective,Learning & Growth,"People, L&G",—,—,Perspective naming differs,Standardize
+Organization Architecture,Org hierarchy,FR-1: division→function→dept→section→team,TOM: departments→teams,HR: Function/Department/Division/Unit/Section,—,Three hierarchy orders,Ratify one
+Job & Workforce Architecture,Sales ladder,Territory Officer / Territory Sales Officer / Senior Territory Officer,Area Manager / Area Sales Manager,Regional / Zonal / Divisional / National Manager,—,Overlapping field-sales titles,Single ladder
+Job & Workforce Architecture,Engineering ladder,Engineer I / Engineer II (iBOS),Sub Assistant / Practical Engineer (plants),Junior / Assistant / Senior Engineer,—,Multiple engineering ladders,Single ladder
+Organization Architecture,HR function name,HR & Admin,People & Culture,Human Resources,—,Function named differently,Adopt one
+Organization Architecture,Finance function name,Finance & Accounts,Accounts & Finance,—,—,Order reversed,Adopt one

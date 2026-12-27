@@ -1,0 +1,25 @@
+Metric,Value
+Total documents reviewed,27
+Total unique terms identified,165
+Exact duplicates,1
+Potential duplicates,10
+Definition conflicts,6
+Overlapping concepts,16
+Terminology inconsistencies,1
+Undefined terms,0
+Missing terminology,0
+Business-specific terms,0
+Total duplication + gap findings,58
+Entities (SBUs) referenced,42 (CTC) / 34 (strategy) / 56 (reqs) — to reconcile
+Coverage note,Google Drive policy/SOP library NOT reviewed; ERP dept master data incomplete
+DOMAIN-WISE FINDINGS,
+Organization Architecture,16
+Strategy & Corporate Governance,14
+Operating Model & Process Architecture,20
+Job & Workforce Architecture,25
+Performance Management,17
+People & Talent Management,13
+Business & Operations,14
+Finance & Commercial,25
+"Risk, Compliance & Internal Control",13
+"Technology, Digital & Data Governance",8
